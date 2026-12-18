@@ -1,0 +1,1332 @@
+{
+  "date": "2026-12-18",
+  "subjects": [
+    {
+      "id": "criminal",
+      "name": "刑法",
+      "exams": [
+        "調查局",
+        "司法官・律師二試"
+      ],
+      "desc": "故意過失・正當防衛・共犯・財產犯罪・沒收…實務見解與修法",
+      "columns": [
+        {
+          "label": "⚖️ 最高法院・大法庭見解",
+          "items": [
+            {
+              "title": "大法庭統一法律見解！開車撞傷人 僅「故意逃逸」者才能吊銷駕照 - UDN",
+              "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE54cDBUNUxiN3FLWno3akFmLW9LNkJPMndXMTRLU01GaUg3MXFMLUxZM2ptaHlnSFVrV0pkX2w3NkpCaW1fU1ZyRHhrYUlYVVkt0gFWQVVfeXFMTVhBUElNX1JXcGdJWks2dGMyS0ZIZnpjeXJpZFlCenFndG1CUVgtR01NeUhvcUJUV3p0ckFZaDFtTnRkZTlxa3NoeWN5cGJ3eTVuNm9VOUE?oc=5",
+              "date": "2026-11-18",
+              "meta": "UDN",
+              "summary": "",
+              "is_new": true,
+              "_sort": "2026-11-18"
+            },
+            {
+              "title": "大法庭重大裁定 單純偷拍兒少不能論處7年以上重罪 - 中時新聞網",
+              "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5sUjlIalMyMnZDNU1MZ2xLb3ltcmV2aFlzWGFFNE5scklxQjJyZFoxN2J0M19PTlFEUlJkSTFlSW9DWmRXZjJoTlF6MFZaTWRva1M1TDVRSk01WFNud3RUazNhb2FLcnAyT1hSNDBn?oc=5",
+              "date": "2026-02-04",
+              "meta": "中時新聞網",
+              "summary": "",
+              "is_new": false,
+              "_sort": "2026-02-04"
+            },
+            {
+              "title": "最高法院112年度台上字第5354號妨害性自主案件經由徵詢程序，達成統一見解新聞稿（114-刑01） - 司法院全球資訊網",
+              "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5QYTdsZ3NnbUdRc21DNWliSkZMWHVrNmtWbEZBaVk5Z3hlRjNxOWU3SWhyaUdIczZCUDlMX0ZNdGY1RXNIcTFZUmRWNUVpc1M5M1VIQWFDbFp5VHZSNE1lTnBTQmNObkhuY3FB?oc=5",
+              "date": "2025-02-12",
+              "meta": "司法院全球資訊網",
+              "summary": "",
+              "is_new": false,
+              "_sort": "2025-02-12"
+            },
+            {
+              "title": "中華民國領域外犯不適用刑法之罪 大法庭：不受理 - 自由時報",
+              "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5iR2NhdFVfWmlNcEl4bjhEQW52UGdlRmtjVWdjZFhpNENJWlFyWkVpa2s5eEl1S0J6ejZlblR3NFppRnp0VU9PVml3akpFWkJ5R181QXVLWnRqZ0xCZWtnT01uTlhmS1U50gFuQVVfeXFMT1ZuVG5kMElSaV9DMTVSaXdLVkpfdjhBZ2cwdjRfQ21hN21Ia3ZlaHlRSmUxQTZJVjVLbHJCRko2bFJyX1E0bHhSOHVsTjdHSXdqWkNYdDd3NE5SR05YRmg2S29wSnF5X3RoblVJcWc?oc=5",
+              "date": "2022-05-18",
+              "meta": "自由時報",
+              "summary": "",
+              "is_new": false,
+              "_sort": "2022-05-18"
+            },
+            {
+              "title": "談最高法院大法庭「累犯之亂」 刑法權威點出核心問題 - NOWnews今日新聞",
+              "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5ENXBLTG5HY0tRNnZrazF4NVFhcTkwQm8xcG9HMTJ3VmlrN0R5cUxTYUJIX0lYUk54RThhRzZtMlkxb19ORDlnbkRTMEvSAVJBVV95cUxORmNXbmRjclludTQ0RExXajdzUF9DellTNGtZbkQ5bUhra3Z0aFBqQjNkYmJKU3ZKQkRKRjJzZlczcThwenQ2c0pyVjdsUlYwVHpn?oc=5",
+              "date": "2022-05-06",
+              "meta": "NOWnews今日新聞",
+              "summary": "",
+              "is_new": false,
+              "_sort": "2022-05-06"
+            },
+            {
+              "title": "最高法院累犯裁定大走鐘 刑法權威大師點出核心問題出在這 - 鏡週刊Mirror Media",
+              "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE01NHRkT0RhWTR5cVg0cG5JN3dHanVpM2Z0ejdWcHM3cmFULW9uZ2YtRTV6cmlDWkpOMV90c3Z4RTd1dGo2ektUcUZXZTNhR3QzdmNUYUdKNnhjMFU?oc=5",
+              "date": "2022-05-05",
+              "meta": "鏡週刊Mirror Media",
+              "summary": "",
+              "is_new": false,
+              "_sort": "2022-05-05"
+            },
+            {
+              "title": "蘇永欽／大法庭累犯裁定 司法造法時刻 - ETtoday新聞雲",
+              "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1GNlROQmswUjdCM2ZIZGFudmpvel9PSzc4eHgtd3A5eFk0enlrNW5GclNjOEN6emo5YXEwTFRkY0NnWlhMYmI5cjhuSHJYa0HSAU5BVV95cUxQS01XNzlMeXZ3LWx4QzR0T1VWV25vMFgybjI2UzdlaDFJNUpCaFVrRWo3b21LS0c2QXozcHYtbTNESC1fWW55SUVNSXFRNWc?oc=5",
+              "date": "2022-05-05",
+              "meta": "ETtoday新聞雲",
+              "summary": "",
+              "is_new": false,
+              "_sort": "2022-05-05"
+            }
+          ]
+        },
+        {
+          "label": "📋 修法・新法規",
+          "items": [
+            {
+              "title": "防制網路販毒擬修法 業者不配合最高罰百萬【獨家】 - 中央社 CNA",
+              "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBMa0RMX09pclF6VVdVZWFKN0VaejhoOE9oYW9JTE5BRzVMY2RsZzMtVjY0MW1vUDhVM2ZUY1FWanBBWmZ4amRUd19vSWR6RTQ3V2xsdlN6b2NhTGZPTGpF?oc=5",
+              "date": "2026-11-25",
+              "meta": "中央社 CNA",
+              "summary": "",
+              "is_new": true,
+              "_sort": "2026-11-25"
+            },
+            {
+              "title": "遭疑刪毒酒駕「沒收條款」 民眾黨不忍了：回應社會期待還要被扭曲 - 自由時報",
+              "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9hWGxxSTkwQ28ycXJPc3luWlVGLXhHYmg3alViNzRvQjNjTnE1aUlQaEgxYjFUV0lSSHNGNDU2MnNEQjBBNmdKM054Q2h4MHZKSHQ2UW9PVXV1bzdybEtlQW9YNDZCRkFfc2fSAW9BVV95cUxQU0hhNHpzQXlXeXhFOUhYaFFnYTVXWktZV3RJMWpFRGN3M2FZX0J6ay1oNXNsTTFTelpMODRSdVcycWx1aElQSWxYLXpVVXpodnJXb2tyM1VnVklUU0h0eWVWLWpMVzNXM3ZpMUliZmM?oc=5",
+              "date": "2026-11-01",
+              "meta": "自由時報",
+              "summary": "",
+              "is_new": false,
+              "_sort": "2026-11-01"
+            },
+            {
+              "title": "立院三讀》刑法修正！毒駕刑責全面加重 累犯致死可處死刑 - Yahoo新聞",
+              "url": "https://news.google.com/rss/articles/CBMi9wJBVV95cUxPZUpRNHdRWDdNMTJyYUh1dllpMGRwYXlPdURtSHZvSk12M011VklMUXRiOW9qblZsOTU1em5tUDF4X1JlY21xbXBUU0NYRmdrTDJmd0EwYlNWY1VKSnpRN1RaUDJ2VGR0RUFSNjlCRVVXd3lWZFU0Y3VNQXVLRnNVOTNrVkd5R09hSUJXQzV6QlNSaWRNeDRTT05aai1JWnh4MkpPNlFSc0tncmYyUldVeXNZU2VjVU03SGRYVzd2VlZnVGtTd0pRcV9SeE4wc0Z4TnMzRGNuaU1TcC1RRzVmQ1U4dUw3bnBOZFBVcmNxVndSVVY0aFZCcmlneFRaeEgyX1E0YXkyemdvekxsNUtjY2hkelBmUU96LVpCMG0xMmQ1c2x6LW5QU1A2Ulo1ZUt3U2pOSnRpLVhibTJYNW10amFyeVU5WHFaRnpFRnY1VzdCdTNnNHpmNnVXVU9oZVQxU0hKQkNtYUc5eGdTYVo0akdGLWRCTlk?oc=5",
+              "date": "2026-10-30",
+              "meta": "Yahoo新聞",
+              "summary": "",
+              "is_new": false,
+              "_sort": "2026-10-30"
+            },
+            {
+              "title": "立院三讀加重毒駕刑責 10年內累犯致死者可求處死刑 - 公視新聞",
+              "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1rOTVGVklWbXhYcGRPUWVRM25sVUJWN015YkM2WkRyaG5aTDA1dTVJb2l1QnpxTDJyeGllNHVxUUN3M1MzU2gzSUJ6YVNQc00?oc=5",
+              "date": "2026-10-30",
+              "meta": "公視新聞",
+              "summary": "",
+              "is_new": false,
+              "_sort": "2026-10-30"
+            },
+            {
+              "title": "立院三讀 毒駕再犯致死最高可判死 沈伯洋等綠委未投票 - UDN",
+              "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE40SXk2aV9iV0h2WkdUMlFnWXRqdFBfZk56TXVPZ2l1LUhNTFRtclgtWEt6cHFhcEdHTHBaWl96cGVnV3RTWWkxcFhvUjdJaHJY0gFWQVVfeXFMTXZIQkp0ZVR1eWl1Um9wNWlIZ094VmFsbWVTWDlGTzBnZ1Z6dDVvZlhtc1Zid3VkR09oMFdCSDVjQm45a2t1Ty1ZSW53Snk2YWFwem9za0E?oc=5",
+              "date": "2026-10-30",
+              "meta": "UDN",
+              "summary": "",
+              "is_new": false,
+              "_sort": "2026-10-30"
+            },
+            {
+              "title": "立院三讀《刑法》修法 毒駕10年內累犯致死可判死 莊瑞雄轟藍白倉促立法抹成縱容犯罪 - 台灣好新聞",
+              "url": "https://news.google.com/rss/articles/CBMikgRBVV95cUxNU1dkVUZEVDg0RVQ2TkNvVm43VDFtRzd2QzRhTDVheHZnV3hudFI2UE1DeURrR0hXLWxOWDh0NC1oZ0RNUEFOelRIX2hfUnFZYzZFVGJDLU52SVFaSFZySEFGREVLUlhBRmJKS3BScDFoaFU1TE1icC1rTHlxbS00N2dOSWUwYzBxVWp5YWtPTmMwNWlYMl83Rzh1MXpxUkQ1WUNSUFNvTElhb0M1WUVnREQ3M00tcVpyb2tCcC1LejZMZXpuSFpSLTVncE1MS251cVI2Z1BzQUYxM0hWTjRqLWtjSVQyeTdyRGh2a0ZFNDFOTDJPWEYxUkYyS0o3RzJ5RDl3cThpcXJyRU1EWjh6RjBOeUxGUTVJWkJfWDd1TXUyOU9EV0NCME1pRk13akFib1FnWWxPYTFtc0JlSHpHTkVIaVBfQ0I4eHZEanAxSnZJRWZSNWNWM2RsODZTdlk0R2hSbnQtNEZnbnY5eTdTV005MGhvRkVlXzVwaF9ReHJoZlNVcEM2TFF0RFppWHlMQ1ZMeWVRYzJFTGJ6aXZWWkZzMFVCdW1Wa3FPYnBpeFJxWWEwRC1jbXNzZ0FWWFFfdlJFQXIxZXdfYUxfNHFoQTNyVWNHdllwcjJqU29xblQ4S21KRVBfazFoZGVmTnU0czJzZ2dmQ3ZZME16RjVzdll1WWt4QzVkUzBtbFF6SW40Zw?oc=5",
+              "date": "2026-10-30",
+              "meta": "台灣好新聞",
+              "summary": "",
+              "is_new": false,
+              "_sort": "2026-10-30"
+            },
+            {
+              "title": "法務部提刑法修正案提高毒駕刑度、增訂沒收車輛| 政治 - 中央社 CNA",
+              "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5QeTJoOGdNSE9Ba1JkMW13MFhDOUJqeUxod2g3S3NDUjRmTFJWLV9MY1VVeXpFaEVpRi1ueTh1SlFEVzJJOWVmMWFQWW1GRGRyS185NHVaUHViTUlQMnYw?oc=5",
+              "date": "2026-10-13",
+              "meta": "中央社 CNA",
+              "summary": "",
+              "is_new": false,
+              "_sort": "2026-10-13"
+            },
+            {
+              "title": "藍綠論辯鞭刑修法 重刑嚇阻力引發關注 - 原住民族文化事業基金會",
+              "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1sN3BQQldEZ1Zfb1FTdU5aRS1oeDc1dFpyZDQ0OFhXQjJjenBEamFTal9NSGhqQldHTDBXc3ZtOU5qeWtTc0E?oc=5",
+              "date": "2026-10-02",
+              "meta": "原住民族文化事業基金會",
+              "summary": "",
+              "is_new": false,
+              "_sort": "2026-10-02"
+            }
+          ]
+        },
+        {
+          "label": "🔥 社會矚目・考點熱區",
+          "items": []
+        }
+      ]
+    },
+    {
+      "id": "crim-proc",
+      "name": "刑事訴訟法",
+      "exams": [
+        "調查局",
+        "司法官・律師二試"
+      ],
+      "desc": "羈押・搜索扣押・證據能力・傳聞法則・沒收程序…",
+      "columns": [
+        {
+          "label": "⚖️ 最高法院・大法庭見解",
+          "items": [
+            {
+              "title": "司法烏龍檔案：「敵性證人」由誰聲請調查亟待大法庭統一見解 - 鏡週刊Mirror Media",
+              "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1PMU9hclRIM1BuMUNLUjgycUZwM21QTHJkMGxUbnVGWVlkNkFnTDR2Yk9CN0x5eGVlMnhDOEJPZWVSWTgtNktYaUdaMW94RjRGUWpLcF9WbHpSX1lMSGRTaXhjRQ?oc=5",
+              "date": "2026-10-26",
+              "meta": "鏡週刊Mirror Media",
+              "summary": "",
+              "is_new": false,
+              "_sort": "2026-10-26"
+            },
+            {
+              "title": "司法烏龍檔案：「敵性證人」由誰聲請調查亟待大法庭統一見解 - 鏡報",
+              "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE50MFNTUmZfdDlxU2tXN0NSMkdBY1BiUkdBdVY0b3J5OEV1MFJNdG9DM3g5SFhRbmJPRmdaVE9HUDM2dkhlaE5UelFXX2tnQXdwdUE?oc=5",
+              "date": "2026-10-18",
+              "meta": "鏡報",
+              "summary": "",
+              "is_new": false,
+              "_sort": "2026-10-18"
+            },
+            {
+              "title": "監察院平反鄭文逸案 最高法院前院長吳燦： 無害瑕疵不能無限擴張 - 匯流新聞網",
+              "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1yQUFUWjhUMmtCNjBVbkVqQnlZZXgxMUZRN2VTRFBGdS1oR2ZWSEtaYVR2OFNHVF9HRTQ3RlZ5bDZpc1ZfdlFXYV9R?oc=5",
+              "date": "2026-06-12",
+              "meta": "匯流新聞網",
+              "summary": "",
+              "is_new": false,
+              "_sort": "2026-06-12"
+            },
+            {
+              "title": "大同案台商炒股被判13.5年監委轟最高法院及高院：侵害被告防禦權| 政治 - Newtalk新聞",
+              "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5Cbl9zNVYtQjVDcFUwT0FKenE4ek5LMVkteW52RGprOHNETnZHZHNtcy1lRG9XWXlpeUljdWVUN19MWGwzdFNDcTkwQTRaNV81M1lXbEJLZmtHRjg?oc=5",
+              "date": "2026-06-12",
+              "meta": "Newtalk新聞",
+              "summary": "",
+              "is_new": false,
+              "_sort": "2026-06-12"
+            },
+            {
+              "title": "刑訴法上訴不可分原則釋憲案 憲法法庭宣判1940年判例違憲 - 公視新聞",
+              "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBjclMxY0xielpyVWlMUFRlQmQyLVppSktSRjVONlF6UThHbDU0UWhoaUFnMzkyTW9KWE80ZXltbUhlMVo4VTFiMl95ejA2Ujg?oc=5",
+              "date": "2026-05-08",
+              "meta": "公視新聞",
+              "summary": "",
+              "is_new": false,
+              "_sort": "2026-05-08"
+            },
+            {
+              "title": "憲法法庭再作判決 三大法官籲：避免成為「空前絕後」例外救濟途徑 - UDN",
+              "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1VWTlEeWNTbHFzVzJYaTJhU3dweW5KUkNGTWs0cDJwTG8wOWhxaEtnMm1JRFE1eEMtZS1KOWRYRzJ1dHI3NDJUMURHb1FMd0ZN0gFWQVVfeXFMTW5QNkJyYlhkVzZKVDF2M0pKbFYyLUVNaGpURFNaN0ZXMTgtYWVvQTJHNlFOZlBzWGU5QVBiNEN0MkgzZnRnaC1NaFhCS2lXaTh4ZldEcEE?oc=5",
+              "date": "2026-05-08",
+              "meta": "UDN",
+              "summary": "",
+              "is_new": false,
+              "_sort": "2026-05-08"
+            },
+            {
+              "title": "捲土石弊案「無罪變有罪」！檢察總長「5度非常上訴」救不回釋憲結局曝| 社會焦點 - 太報 TaiSounds",
+              "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5lTDlCZjdvSkxMNjlURXZTSjlqUEpLcmw5QnVFV2Z1RWY4WUtHQmNyNEpWclN0U0VZeHFsZDFWdjgtQnNjamJRRWM0dFRzSDBxSEV5M0xwNjVndFU2?oc=5",
+              "date": "2026-05-08",
+              "meta": "太報 TaiSounds",
+              "summary": "",
+              "is_new": false,
+              "_sort": "2026-05-08"
+            },
+            {
+              "title": "刑訴法搜索、扣押等相關規定未保障律師、委任人間祕密自由溝通權部分違憲 - 司法院全球資訊網",
+              "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQQjY2akZfQnhGY0l0czhWbHlnMWlUazE3TkFGcmlCV184cXFPVEV1b1hxU3JxZHo2XzdSb0NURkI3a2ZrYUU3bHFuUEw3ekx2X0dCSlB1M3h2eU1WUTlPS1FMckpHT0RQVURfa1A5Yk5PN3ZCOTg4S01vcmRobG9lWE1DRFg?oc=5",
+              "date": "2023-06-16",
+              "meta": "司法院全球資訊網",
+              "summary": "",
+              "is_new": false,
+              "_sort": "2023-06-16"
+            }
+          ]
+        },
+        {
+          "label": "📋 修法・新法規",
+          "items": [
+            {
+              "title": "提高我國人權法治化保障水平（堅持和完善人民代表大會制度） --新聞報道-中國共產黨新聞網 - 中国共产党新闻网",
+              "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5WdWExLWtLZmxrYnFuVkF0bjdvWXJUd0JPLVVaTlY1UF9LazVjb1JmamQ2M2NYSmY2aVRRbW1nN3Zua3ZFekc0M0RrUVlXVTB5TlhKUE5NUzJJZVd6X0lxck5iTE5uNXpxVkd3YTRGY2s?oc=5",
+              "date": "2026-12-17",
+              "meta": "中国共产党新闻网",
+              "summary": "",
+              "is_new": true,
+              "_sort": "2026-12-17"
+            },
+            {
+              "title": "全國人大常委會初次審議刑事訴訟法修正草案 - TDM",
+              "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQVmFfbjl1V0M3MExLVGFJX19GZlUxXzFYUndUMExKOTZnZTJMQmdnaFd5TTQ0em5zaTdKMmVOcEVReV9la0NHZEdnODBBMnFuSmJIS1hWMEVqSzg3dVBVT1pkUFBWOXlwa0NZLXhrUHktRHBiWVBQYUxSUFBZSWU0U1BMelo4SzA?oc=5",
+              "date": "2026-12-15",
+              "meta": "TDM",
+              "summary": "",
+              "is_new": true,
+              "_sort": "2026-12-15"
+            },
+            {
+              "title": "解讀｜ 中國《刑事訴訟法》修訂涉「指定居所監視居住」，哪些爭議仍未解決？ - 端傳媒Initium Media",
+              "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQNi1UMVJCNnk4MUF2NlR5NDBCNWdBWXZMZXZfMXNLSUUxUDFtcmM5b01PSHFOUjU0SXhTRjBLdkYya05oTDk3dElBWWpEelBtcnBPd3JSSzZxcUVlcm11RGs4bTF6aEp3Yk5PUFZtYzRkV2puZ0tqNEpyb1p6UlhFWDFGRWtELXNyUUs4QW52RC1wMENDRUE?oc=5",
+              "date": "2026-12-08",
+              "meta": "端傳媒Initium Media",
+              "summary": "",
+              "is_new": true,
+              "_sort": "2026-12-08"
+            },
+            {
+              "title": "起訴書判決書載住址恐遭尋仇 洪孟楷提修刑訴264條 - 報新聞 Mega News",
+              "url": "https://news.google.com/rss/articles/CBMi3wJBVV95cUxNMTg3ejc0SnRvZEtwR3pSbW5oV1FtT2d4T0dlalBZeTBqSUtYMUFCT1h2MW81NjROc0c4RDdlUVJJSHVuZ0o3OUVPaG9BdzV0QVRraXlLcmJfWVFWNEhaSTZtenZzVElWemIyVDBKYzlXc3ZNckhPT0lHWHFFdFg3d3J5RGdJV3JBaEFuLWNKSzJzUEZsZnBTel90eVhfWXpOeVdIYkltNnFHVnk3el93VWVBVGNJRHF1U2tzcjdtbFpEUjRwUC1NbWJyLUxtNEkxY1NkeWlzYjUxZDJoTTZqM3ZQZ2RkaU9ibnZlbVNQT0F3TVozd2VmVkhOMHJ5Zi1DSW8teW9jVU5nQk5aWnI4cjZoZVlGcWlnYkZ0MXlCbG1nNUw3d1NTNEpCc29FR2t4NDMzdzU5WWUwRC1TSkpxUXNnUVhGTFI5cUVpSnBJY25qVE5ZcGhtM3RyVjBNSUU?oc=5",
+              "date": "2026-12-03",
+              "meta": "報新聞 Mega News",
+              "summary": "",
+              "is_new": true,
+              "_sort": "2026-12-03"
+            },
+            {
+              "title": "中國擬修改刑事訴訟法 加強被害人權利保障 - www.hkcna.hk",
+              "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBSck5KQVZkbmhnZGxJRXZsYktsN3EwamZNbXVZdFdwSnNHdV80RjlaYUU3S29aWkdVVGFqZ0ZaMERqRVdkdWxsY2VGTnJMd2JiMVRRcVJXYnRFa3RkVWYwOUNlSnBKRUF5c0ZKazNoNA?oc=5",
+              "date": "2026-11-02",
+              "meta": "www.hkcna.hk",
+              "summary": "",
+              "is_new": false,
+              "_sort": "2026-11-02"
+            }
+          ]
+        },
+        {
+          "label": "🔥 爭點熱區",
+          "items": [
+            {
+              "title": "林宸佑涉共諜案二度交保遭撤銷法院更裁羈押禁見| 社會 - 中央社 CNA",
+              "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBKV3hKc3ZWX2txY0h3TGFnU2lURjNIVk0tVUgwWmRXaHNSVFlxWGZYQ0ItT2NEM3BaZGtyUVFsREgxajhudXRkY2xfaUlUYWFFR0x2eVM3bnpvY3JKS3R3?oc=5",
+              "date": "2026-12-17",
+              "meta": "中央社 CNA",
+              "summary": "",
+              "is_new": true,
+              "_sort": "2026-12-17"
+            },
+            {
+              "title": "「馬德」共諜案交保又羈押掀風暴！橋院、橋檢連發聲明互槓 羈押、轉軌爭議全曝光 - 鏡週刊Mirror Media",
+              "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBPZG42UEdIQVltb09QUG9oRlNjcGxYRW5RRXVFSkdjb1NvWnNzaDdtZWtaOUlOaWRnRmt3TWxRVUtJRkw0LXFlMzBQb2FKc3hIaVQ5MFZHRzJEM0E?oc=5",
+              "date": "2026-12-17",
+              "meta": "鏡週刊Mirror Media",
+              "summary": "",
+              "is_new": true,
+              "_sort": "2026-12-17"
+            },
+            {
+              "title": "橋院今重開羈押庭 「馬德」提早現身法院 - 自由時報",
+              "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5YWlluWXBVSEFaUHAxaU5qZVpYSWdPbTdveXFMdTEwWUlLUnlYTTJWQVpkX1VxajU3RFpuRHJENDJSVFVxSUJVUUlDX0xoU0hUTXlUZVlVV1BtM0swMVliTGp0Z0pxaG5GTXfSAW9BVV95cUxOQXg5T2hGWFNxb3BIMnk1a05sSG5qZUNpUFlWTXp0TXV5bjNHSzFQck5XSzJkaHRXQXo1MnlubUFOZV9Vc3FKZnFDdEhxbDlrNXFEY0lxejhCN29rOE5yTEp2TGNCM0NMM0g1Z2NvaTg?oc=5",
+              "date": "2026-12-17",
+              "meta": "自由時報",
+              "summary": "",
+              "is_new": true,
+              "_sort": "2026-12-17"
+            },
+            {
+              "title": "反轉！「馬德」共諜案改裁延押禁見 橋院重砲批檢方：偵查未完備就起訴 - UDN",
+              "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9BdlQxNVQ2aklPdGRBUV9mTGxCbGRjUEtzUzFwYlF4cEJlU1RPNzVlSmU2d2F2SktUN1QtNzhIZWUtXzRuMEN2cFhlNVBVMVJa0gFWQVVfeXFMTUJ4cmtMX21OY2UtSjZ0STlaUXJzLUl4MlV5VzF4VW5GNVUyTURUYXNhdEs4REtoSnE0TkZ4dUFIeGZ4dnVEekdCN1I3THhobU5hWV9vR1E?oc=5",
+              "date": "2026-12-17",
+              "meta": "UDN",
+              "summary": "",
+              "is_new": true,
+              "_sort": "2026-12-17"
+            },
+            {
+              "title": "增修保全羈押制度防逃？ 法務部、司法院意見分歧 - 公視新聞",
+              "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBDajNlV3hvSVF3NGM4VktSRkFqVUYwNU9nVGhwMnJwMmZGN0luMVRIb2pPS2NvNThKa0JWbkRjdFpLdzFURmoxdGNFQlpLNnM?oc=5",
+              "date": "2026-12-17",
+              "meta": "公視新聞",
+              "summary": "",
+              "is_new": true,
+              "_sort": "2026-12-17"
+            },
+            {
+              "title": "為何一度放「馬德」交保？橋頭地院怒撕檢方：提證據就拖7個月，羈押期早被耗光 | 張大任 | 新聞 - 風傳媒",
+              "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5jY2kzWmhYNHB3ZlR4NWphOXlaZjBhYmUxZjltSUJuOWhxQWU5c3FjU1FUMVhOVW5iZjBESVhGUE4tYUlBcC0wQ2hXaFBEUQ?oc=5",
+              "date": "2026-12-17",
+              "meta": "風傳媒",
+              "summary": "",
+              "is_new": true,
+              "_sort": "2026-12-17"
+            },
+            {
+              "title": "2天2次羈押庭！「馬德」70萬換自由生變…再現身法院反應曝光 - 三立新聞",
+              "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE8tai15d1JfbjhMbUNVTGstOE1way01cXY2dFh0aWs3YkpFckR2MERVcVJkWXpaUFU5LUNqekdCWkEwVndjcFdYY9IBTEFVX3lxTE5HVVA5Uld4eWRWTHJWQUZXYktsb1Fnb3JzZWlNVDJPLUxpaHRucnBEYWxwOEhDOGUtV3VjSEFHYlFsemo2Z3JLYzBQLWU?oc=5",
+              "date": "2026-12-17",
+              "meta": "三立新聞",
+              "summary": "",
+              "is_new": true,
+              "_sort": "2026-12-17"
+            },
+            {
+              "title": "70萬交保、電子腳鐐也擋不住！檢方二度抗告轟國安破口，橋院裁定馬德林宸佑羈押禁見、重回看守所 - 放言Fount Media",
+              "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5MbHBGV3ZRT2FzVXl6TzNrM0hUVDlrYjlZUzctWEkwQy1hd3hHRTQyMlZtam1YUTAzeE04R05vbDhGYlQzUWxkamJVTGQxLTFuQ2c?oc=5",
+              "date": "2026-12-17",
+              "meta": "放言Fount Media",
+              "summary": "",
+              "is_new": true,
+              "_sort": "2026-12-17"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "admin",
+      "name": "行政法",
+      "exams": [
+        "調查局",
+        "司法官・律師二試（公法）"
+      ],
+      "desc": "行政處分・訴願・國家賠償・裁量・信賴保護・行政罰…",
+      "columns": [
+        {
+          "label": "⚖️ 最高行政法院・大法庭見解",
+          "items": [
+            {
+              "title": "桃園高職教師性騷擾再犯遭解聘 提告敗訴確定 - 自由時報",
+              "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5jVkFoWlRBVm1CeXE0ZThYSHZrQzFFc0xzSFNXYUk5dXdnYkpRUmZFaGNvSTlteGE5a1BFb2FObnZiT2lSSVJUSXFPRllmdWNnRjI4a1FWT0hvNFBkZ2NLNnptUjBBU3R60gFuQVVfeXFMTkZmTm95Rmx6NlRjZ1VmMTFkSW15SU1yNzF3RC1WNzl0QlRwZEtJZ2JIUGlVSFhuQTI3Q1NTOHBxWTlqbmNKS2RLeVNBdzRneDdaNTItVHgxY3NMeGh5Yk9TZmxpSHR2OW84VE9Fanc?oc=5",
+              "date": "2026-12-13",
+              "meta": "自由時報",
+              "summary": "",
+              "is_new": true,
+              "_sort": "2026-12-13"
+            },
+            {
+              "title": "最高行政法院裁定有瑕疵 彰化潭墘國小廢校重啟評估 - LIFE 生活網",
+              "url": "https://news.google.com/rss/articles/CBMi3AJBVV95cUxQTk9YUFhfVTFsUDVYSmNpdl9ydzRlM2VXTTRYNnZYWGJOeWcxUjFSbVNlaVFjV19qTEhDQ0F2X1BGTDNYSURTLWVDdGJzYVVYWGlRdVhHRXllaXJoVTdyUEplQjk4NUs5cWFuckdFalRXUlVzWEw5b0cxam5QbUI3VzY0VmFOZUZVX0pqMTZpR25SX2FnTHUzdXhMUUxKX2hTNFlBQnBENHdGeHdxS2R0RnozS0xzMGIxSi1wUFRQb3RWaHEyS2tuc2IweTkxMWNzRGsxS29mWlRUU1BwM1NWWTljaDdjZHplYWViN3ZTTXVQa2x2VGYwSjRTSDVXUkJELXhFdGdncDQwZEdXdGJEVGRZOW9wTElBZVluTUZYLWRjeUYyRTNrRVh0cXhOX1dDUzl6VUh0ZG5FMjRtd3NYU2RWNzhjUkEzVUVyQWp2cHVpZ3ZjVF80ZUVwRzc?oc=5",
+              "date": "2026-11-26",
+              "meta": "LIFE 生活網",
+              "summary": "",
+              "is_new": true,
+              "_sort": "2026-11-26"
+            },
+            {
+              "title": "肇事逃逸一定吊銷駕照？大法庭裁定以故意為限，收到裁決怎麼辦 - maygoddejia.com.tw",
+              "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5xbkd1TkNsMkwzajJOWXltVGZta2FEeHRMMlVLVnptYUhpcU9DNTBtN0Z6Q0tMdVN0OTBOajBUbEEtYlZiNnh6SmpIRHV3cGFlVi1fd0I4cHVBdnRPTEpKcUJqVDhiWHRnNF9RWXN3MXZKNjc3aVVmZDI0dmhFY1k?oc=5",
+              "date": "2026-11-20",
+              "meta": "maygoddejia.com.tw",
+              "summary": "",
+              "is_new": true,
+              "_sort": "2026-11-20"
+            },
+            {
+              "title": "最高行大法庭統一見解 肇事逃逸吊銷駕照以故意為限 - 信吉衛視+",
+              "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE10MndUTEFZRlJqampDNE0ycHBfZ09YNDQwUVNpVG04dVZrODlsSHZtUk90VEswSnNrREZMdzVzd0M5SXRBN0J2ZEVPcV9tNEtN?oc=5",
+              "date": "2026-11-18",
+              "meta": "信吉衛視+",
+              "summary": "",
+              "is_new": true,
+              "_sort": "2026-11-18"
+            },
+            {
+              "title": "最高行認定彰化縣府決策有瑕疵 宣判撤銷潭墘國小廢校處分 - 公視新聞",
+              "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5rckZqUUNoMEZLcVhJZnJxQ0ZBdGJIeWQ1bWJBSXF0SUEzTXotRV8xOXAxVHp5S3p2Snl0WEhnR2Y1QW8yYU95bkVxdGo0WHc?oc=5",
+              "date": "2026-11-09",
+              "meta": "公視新聞",
+              "summary": "",
+              "is_new": false,
+              "_sort": "2026-11-09"
+            },
+            {
+              "title": "竹市「貴族學校」遭命解散！提行政訴訟救濟被駁回 確定敗訴了 - TVBS新聞",
+              "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1hSUJPN1JkNU1mY3o2RU41LTlWcWJiTlhsQTVDUGZDTEcycFlTM1pLTmN3UVA0NmdHa2hmNmJVNmFfbThQeG5oTFR5UjFuQQ?oc=5",
+              "date": "2026-09-20",
+              "meta": "TVBS新聞",
+              "summary": "",
+              "is_new": false,
+              "_sort": "2026-09-20"
+            },
+            {
+              "title": "革實院案勝訴！國民黨免賠32億元 最高行政法院判決理由曝光 | 蕭宥宸 | 新聞 - 風傳媒",
+              "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE85R3o1Y1FvMElJVXFnYTQ0bXRiWnJhM2pYdnlCMWtTU0VnUDU4bnRYSEhmZ3hQNUVPd0tHTE53bjJubHltZXhyTXdXUFRiZw?oc=5",
+              "date": "2026-07-23",
+              "meta": "風傳媒",
+              "summary": "",
+              "is_new": false,
+              "_sort": "2026-07-23"
+            },
+            {
+              "title": "最高行政法院變更見解 高教工會憂：恐架空教育部監督私校職能 - UDN",
+              "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBYejJYMzN0TmVuVHRBcHo4SW1XVnRvSkZId3M2OEtQRDluRVFNWUo3X0ZwTFA3eTFud2RIUDlNTjg1d2ZpakhwWFkzOG1zeG5I0gFWQVVfeXFMTkk1RzdKWFNRYTdNc3VlRHpKNGxMQXBCMzNvZU4tNjdITDFjcHVhOEdCMklFQzdtQy1KWEk0YUo1Z0lKMVBNdGxjWXJWNGpvUGNnVzVPeEE?oc=5",
+              "date": "2026-06-26",
+              "meta": "UDN",
+              "summary": "",
+              "is_new": false,
+              "_sort": "2026-06-26"
+            }
+          ]
+        },
+        {
+          "label": "📋 修法・新法規",
+          "items": [
+            {
+              "title": "「行政訴訟法」修正初審通過 高等行政法院增設「地方行政訴訟庭」 - 自由時報",
+              "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9vVkpESjVYamFWc3VnQ1FNWHRZeHFlakkyanFHS1pIeEMzMHZaZHp5LTlHQ0RhM21ralo4RkdhZGMwMHdrdkRZRG1nWnRKbUFGV1FoclA0bnBqQTBSb3REckduRG1UUmZvV0HSAW9BVV95cUxNRF9jZTBhSnc5X3ZkMUk1dmN5OE1yN3dWWkRqQnRJVW1Bc3lzNUpxUGZDdGNuSW1xd1k2Z25pcHZ2bVh3NndNYXQ5dzhBOG5wM3BiLVZDZkY2VWo2czFZQjBCNTU0Y196X3I3Wlk4bTg?oc=5",
+              "date": "2022-05-25",
+              "meta": "自由時報",
+              "summary": "",
+              "is_new": false,
+              "_sort": "2022-05-25"
+            },
+            {
+              "title": "強化訴願制度、周延救濟權利 政院通過「訴願法」修正草案|內政 - 僑新聞",
+              "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE80ZVR5STc4NEVDaVF0R0tQWUpsWndCZUM4TkdqQ0YzTndvR2ZTbTRuZXJKR0ZNVjZLdDE0dDg0R3F2NzBZb1B5bGJldw?oc=5",
+              "date": "2022-05-20",
+              "meta": "僑新聞",
+              "summary": "",
+              "is_new": false,
+              "_sort": "2022-05-20"
+            },
+            {
+              "title": "貳、行政訴訟堅實第一審新制修正重點 - 司法院全球資訊網",
+              "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE4wMFFLWTZWTlVlUzluZ1RMYVdsSC1pWVdpUGhITGxqRzN3cHp1SERiVnhrTFJLVERfS3ROcU16SnRKSmpFVlZEOUFvbVgwbzNtZ0t6QkFncHA?oc=5",
+              "date": "2022-04-30",
+              "meta": "司法院全球資訊網",
+              "summary": "",
+              "is_new": false,
+              "_sort": "2022-04-30"
+            },
+            {
+              "title": "灰色地帶「職權命令」入法、恐成行政機關擴權後門？法律教授洪家殷 ：與其消滅不如法制規範 - 沃草",
+              "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE4yWi1TdVlON2JMR2lCaUtTNUV3cDVoX3BIQVRicUpDMmNhUEYxeVVzNzlzUUFrRU82UXN3cEd3dXdHVUp1QnFjRU9kSVh6YnBRT2FaQTIxd0Nlb1Fv?oc=5",
+              "date": "2021-12-24",
+              "meta": "沃草",
+              "summary": "",
+              "is_new": false,
+              "_sort": "2021-12-24"
+            },
+            {
+              "title": "國賠法大修》周宇修／訴訟費「預納」制度非改不可！ - ETtoday新聞雲",
+              "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9YVzBYZk9DeE1TUUpPSW4zT18yMlRCaDhTY0JQUUFhVGk2WmRkSVBCRkZLXzMwWEZoQVIyelVVR0k1ZGdLclhxcGNJd2dCMzjSAU5BVV95cUxNak1vVmZoVThBOU1SS0ZXTEcxUzliN3hQbXM3OGlsaDlZR2Y3SUlXWkd6aHNKMHgya3p4anItaTE4b29felczNmJWWEVvMkE?oc=5",
+              "date": "2021-09-07",
+              "meta": "ETtoday新聞雲",
+              "summary": "",
+              "is_new": false,
+              "_sort": "2021-09-07"
+            },
+            {
+              "title": "【生活法律】國家賠償法修了什麼？ - 正聲廣播電台",
+              "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE4zWEhBSHBCZHBYRVFvdkVYT1lvUElzaWM1VkcwRVJqdVlxYzdEY29CeHN1cjZtczlPeHNTWDdYdnNuLTQ?oc=5",
+              "date": "2020-01-02",
+              "meta": "正聲廣播電台",
+              "summary": "",
+              "is_new": false,
+              "_sort": "2020-01-02"
+            },
+            {
+              "title": "司法院全球資訊網-業務綜覽-行政訴訟-行政訴訟訊息公告-立法院三讀通過行政訴訟法、行政訴訟法施行法修正案新聞稿 - 司法院全球資訊網",
+              "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE13dHd4RnBXbk42cDJhLXBtMHI4UkN4anV3NU55ZlRQTG5GT3Y4QkIxNV9GVk15S3NYeVR0SDdMa3JEVVZLNmNRTzVvR29hVTJvRXJja3V6cUJxYUlwX3NnVVZLbnVKNi1Venc?oc=5",
+              "date": "2019-12-14",
+              "meta": "司法院全球資訊網",
+              "summary": "",
+              "is_new": false,
+              "_sort": "2019-12-14"
+            },
+            {
+              "title": "「行政訴訟法修正簡介」法制教育講習業於101年5月18日舉辦，獲得熱烈迴響 - 臺南市政府全球資訊網",
+              "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9sTGVqRkFhbkdkbjg3T0g0bm04OU9uLS1WemxZOGJ3b3R5QVFSVGxnRl82LVBTd3loOTJEWkpTY3p0emF2OVU4TmR1Rkg5dUNTakRoVVY3V3VCRm1mVjdXOVRFeWN4R3NIc29HQlkydE0?oc=5",
+              "date": "2018-12-23",
+              "meta": "臺南市政府全球資訊網",
+              "summary": "",
+              "is_new": false,
+              "_sort": "2018-12-23"
+            }
+          ]
+        },
+        {
+          "label": "🔥 爭點熱區",
+          "items": [
+            {
+              "title": "稅單有爭議別急著繳清！宜蘭財稅局：訴願繳納1/3稅額可暫緩強制執行 - 葛瑪蘭新聞網",
+              "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1Idms2U3hIRl9oWGdnMkVFeFFqRlFNWktPUkNUbzFWRWwwN245aXhWVmY0clhMQnpxLUNvVXFWbkpyYjNkQjB1el9RZ19wVW9lVHYyUERvbnNkdw?oc=5",
+              "date": "2026-12-09",
+              "meta": "葛瑪蘭新聞網",
+              "summary": "",
+              "is_new": true,
+              "_sort": "2026-12-09"
+            },
+            {
+              "title": "徐欣瑩小編夜間偵訊爭議 國民黨：違反比例原則、意圖使人不當選 | 政治 | CTWANT - CTWANT",
+              "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBLbFl1ZGxUMFU0TnJrM3ZidTNrWUhUZnZ2b3lOc2xfR2d3M2JaX2xNdGE2d1gwNm5qVVRzRTFtR0R6ZWVzUDNVQm1nSl92NDjSAVRBVV95cUxNNlpWcGlTZTYtSmt5OUpmaklzLWEtSTZuNlVSdTF3blBUVnQwV0NpaXF6NjV3VFFFdUpwYldlZjNOMFRPWW9hTDluQ0I5eHBjYUpLT3c?oc=5",
+              "date": "2026-11-26",
+              "meta": "CTWANT",
+              "summary": "",
+              "is_new": true,
+              "_sort": "2026-11-26"
+            },
+            {
+              "title": "徐欣瑩小編夜間偵訊爭議 國民黨：違反比例原則、意圖使人不當選 | CTWANT - LINE TODAY",
+              "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOS3h4TERPZHRqNFJpQ2YxYUJoT3BtcW5SWjUxOG9jV0ZhMTdWMElLUmRFWG9Ca3FNNzJnZlBGMVJvTmtZemhkRy1tVE1aRUVTOGZUdzB5a3ZYZ0ROUGVBWHVNNGJVaC02WUpyZDR0WHNreXZ4b2RQdEZwcllYSDFSbE5KVHU?oc=5",
+              "date": "2026-11-26",
+              "meta": "LINE TODAY",
+              "summary": "",
+              "is_new": true,
+              "_sort": "2026-11-26"
+            },
+            {
+              "title": "輔大教授性騷擾被解聘 訴願失敗怒告委員 - 鏡週刊Mirror Media",
+              "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1QZUQ0S1dRa2xFcDJsNWlPU3AwTGNvbXJCVnhqZmFmUTRsazdsZmZMVEdsa1RIS3dOaEF6amdPOC10aHNXQ290UVBkXzR0SnhaNlhXWHVZVzlXRElv?oc=5",
+              "date": "2026-11-26",
+              "meta": "鏡週刊Mirror Media",
+              "summary": "",
+              "is_new": true,
+              "_sort": "2026-11-26"
+            },
+            {
+              "title": "東沙體驗營爭議徐佳青：來不及提訴願已繳清罰鍰| 政治 - 中央社 CNA",
+              "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFA5dEZXX1Nyd01VcnlSVS1QaFVOTHR2MEhKU3FrU2JwYVA3U1lLaGhOdnZkUHNVbXlZb1l4cEFzUXIyNVhEM0ZVaDZ4ejJKT2tXMk5xb1VPa0tob2VuZlpN?oc=5",
+              "date": "2026-09-30",
+              "meta": "中央社 CNA",
+              "summary": "",
+              "is_new": false,
+              "_sort": "2026-09-30"
+            },
+            {
+              "title": "北宜高鐵訴願遭駁回！民團怒集結143人提起行政訴訟- 生活 - 工商時報",
+              "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9Pa1loSWtlX3Zha20yb24zd2dUS2QzQzVzMjhTc29KdGd3TlVaT3RLbmY3SV9XWldkZmhNSk10ZlVUUmRyX3hmWF9jVUhDVDR2N3BjX2xzOGpOZUFuVm5R?oc=5",
+              "date": "2026-09-22",
+              "meta": "工商時報",
+              "summary": "",
+              "is_new": false,
+              "_sort": "2026-09-22"
+            },
+            {
+              "title": "遭解職後訴願成功撤銷原處分 花蓮陸配前村長申請國賠78萬元 - 公視新聞",
+              "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9jQy1oUmtKYk4tYkQ1eHZ1RFFOcmVuZFRRRldPcmVNSU50Qzktc1NzS0l3Qm1pREx4NXZTNnBNSGZGYTlzTXJQMm5PcEtTYU0?oc=5",
+              "date": "2026-08-28",
+              "meta": "公視新聞",
+              "summary": "",
+              "is_new": false,
+              "_sort": "2026-08-28"
+            },
+            {
+              "title": "環評訴願仍在進行…爭議聲中 政院拍板宜蘭高鐵 - UDN",
+              "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBfZzk4YWhDTEpzY25lRFNneTQ4bTgySVR4c3BLV3ZBSFQtbkdSdkN1bF9hbG9ibTJFTF8xazc5M2stV29KVFlhSnN2dU9sU0tY0gFWQVVfeXFMT3JMYWZWLU5HSUV1dkltWWEwdnI4ODZsM3loNjlFaGpJRkZPcHphVTVQTHhqWEotWTlCY3NyWU9Oekl2OGlTSTlmeU5JczBJbEVfbHRiU2c?oc=5",
+              "date": "2026-07-24",
+              "meta": "UDN",
+              "summary": "",
+              "is_new": false,
+              "_sort": "2026-07-24"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "constitution",
+      "name": "憲法",
+      "exams": [
+        "司法官・律師二試（公法）"
+      ],
+      "desc": "憲法法庭判決・基本權・違憲審查・比例原則・正當法律程序…",
+      "columns": [
+        {
+          "label": "⚖️ 憲法法庭・釋憲動態",
+          "items": [
+            {
+              "title": "林騰鷂觀點：大法官卸任後， 也還應是憲法守護神 - 風傳媒",
+              "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1sZmVWTlZoeEVYcGdNakhwaV9DRnNCWDM0UHFmX3k0UHVWNGRveVRyRC1SQ2VzaW9pNzc0SFFxR2V5YnllUG1la2V2UW1wUQ?oc=5",
+              "date": "2026-12-16",
+              "meta": "風傳媒",
+              "summary": "",
+              "is_new": true,
+              "_sort": "2026-12-16"
+            },
+            {
+              "title": "憲法法庭判決：父母已找到合適收養人，仍強制由機構代找，違憲 - 法律白話文",
+              "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE55cUtXY1BzZE4yQVZVOXN0cWVWREN6VXV4OGg0Y0oxMHZFWGVtQjdicHh0R3VsSjhIb1ozUnAzeGdtQ1lFZFAxOHcta044akRKM0sxT19md2k?oc=5",
+              "date": "2026-12-11",
+              "meta": "法律白話文",
+              "summary": "",
+              "is_new": true,
+              "_sort": "2026-12-11"
+            },
+            {
+              "title": "收養兒少一律強制媒合 憲法法庭宣告部份違憲失其效力 - Rti 中央廣播電臺",
+              "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1BcFpyaDd3RVNLbUNLWFY5QlRfc21tZUdVcWVwLWNVSVdHZzRfZnpFOHFpSEtlaGxGbFhFZ0dmZWhJWUxwYUt6bi1rck9WTTk4MG9pMk5kRjg?oc=5",
+              "date": "2026-12-11",
+              "meta": "Rti 中央廣播電臺",
+              "summary": "",
+              "is_new": true,
+              "_sort": "2026-12-11"
+            },
+            {
+              "title": "憲法法庭宣告「收養人須透過機構媒合」違憲 蔡宗珍、楊惠欽、朱富美依舊缺席 - 蕃新聞",
+              "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5aci1MQU1LWXFxdVA5VWxkOFF5bmZJYmVtd0JwZjkxaWRZbjdhRU9nN2VweTJRZkVTZ05LcnhvdjlmSnprNFd6NTBXRG9EbGo2ZHc?oc=5",
+              "date": "2026-12-11",
+              "meta": "蕃新聞",
+              "summary": "",
+              "is_new": true,
+              "_sort": "2026-12-11"
+            },
+            {
+              "title": "收養兒少強制媒合服務案憲法法庭下午說明判決| 社會 - 中央社 CNA",
+              "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBfdk55VFlRSjQ0dVBpSUEwWFI0aDhvQ3ItUzBxQ3BSMFBNNlp3VllMb1Q1LXFtUEF1MWdBNE84bUU5RTFsaEhQUnlOd1BsU0JNWU5nRmFDeDRZNDA1MkU0?oc=5",
+              "date": "2026-12-11",
+              "meta": "中央社 CNA",
+              "summary": "",
+              "is_new": true,
+              "_sort": "2026-12-11"
+            },
+            {
+              "title": "《兒少法》收出養強制媒合違憲！花蓮法官聲請釋憲 憲法法庭判決出爐 - Yahoo新聞",
+              "url": "https://news.google.com/rss/articles/CBMipwNBVV95cUxNVHZ6LXpDQV9DTUhOVlUzNmtyWDFNRlRGZWYxYzJpS0FxUVhRV3hweHJoNlZTTHp4N1VQaHQxTUVEalRuSXp6U2Y1VHQwRjRyQW1LZ1dLSktDT2t5WGVwN1Nmcmc2ak1faDhjX2MtcDg2U0FNYTNNa2V1VnFQazRvWWZsckZFc2pRN05oN3ktVVZscV9zOVRGX3kzZXNRVzJoTEFKcnMxRXVtM2hvLVJwSDlnTmFSdEk2QktvcHVSaGNYQlhISjZPQ1ZZNUVWRUlqRDNjY3BXSXZPclpjdXQ1U1FMOWR4dEJhTC1qVjkyajdUdjB3U2tLeTNyLVM3ZmdqZU1ueHR0Y1F2TS0yckpnRUc0QUxXR054MW5RNnpsZWp4dlk2TEpCdWs5TmlLSUNvYmtuSnMtOGdEVEFMUVVTNWJwdDZ4bE0ySUtFeU94OUFOVVVPVWJyaWdxVnh2aXZtLW1fNTlCbWdBb0dtTGlyVFBRUTJZanRFT3V3MEJ6WUtjWS1JUm42aXZPRGZIemZsNF81dElERFJKZHl6S1FQa1RBYUdkNnc?oc=5",
+              "date": "2026-12-11",
+              "meta": "Yahoo新聞",
+              "summary": "",
+              "is_new": true,
+              "_sort": "2026-12-11"
+            },
+            {
+              "title": "兒少法收養強制媒合服務機制憲法法庭判部分違憲| 社會 - 中央社 CNA",
+              "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9SZjVuVExZalJnTkdFVUdONm1BbXlUZ2gxdUJkQVpENkd5dHYzS09CTVdSQ21KaENOWm9DenpITW8xaGhqbFVWV3M4SHFXVGwtbXNrMlltYy1wLVVYMkRr?oc=5",
+              "date": "2026-12-11",
+              "meta": "中央社 CNA",
+              "summary": "",
+              "is_new": true,
+              "_sort": "2026-12-11"
+            },
+            {
+              "title": "面對憲法法庭分裂 司法院舉辦憲法韌性研討會 - 鏡週刊Mirror Media",
+              "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFB2NzAzY29DRFZvZzgxcXV3VDRic3ZNdzIxdFVtcTk5ckkzQzBSaDJsMGVqOUhEdS1xRkg1TVhRRHlXZ0xFdHAxdy1HUFdzZnFXQjZMN0t0N3FxazNQTHJvNVhHdlNoQQ?oc=5",
+              "date": "2026-12-04",
+              "meta": "鏡週刊Mirror Media",
+              "summary": "",
+              "is_new": true,
+              "_sort": "2026-12-04"
+            }
+          ]
+        },
+        {
+          "label": "📋 修法・新法規",
+          "items": [
+            {
+              "title": "反對黨阻修憲！亞美尼亞總理警告恐破壞與亞塞拜然和平協議 | 民視新聞網 - LINE TODAY",
+              "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFAyZld0ZjJHamhtZ3ZpR1NuZ1hWbXZZcVFEMms3WkVWZUpzcDBIeFVHcmRtRUh0UlZFQkR6NWQ1Rm9kb2dleWtnWHRselg0eTh4UFItLW5n?oc=5",
+              "date": "2026-12-17",
+              "meta": "LINE TODAY",
+              "summary": "",
+              "is_new": true,
+              "_sort": "2026-12-17"
+            },
+            {
+              "title": "立院三讀法案11度不副署 卓榮泰：權利來自憲法、總統若不同意可撤換他 - FTNN 新聞網",
+              "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE15RGhPaGZySUVMTlJYZHo2TGlaQXg5R1FlN3Bld213d003SjVWZzJyZk80SWVtRmR2U0R1eEhqckQzUFNxZ18yMmRsbw?oc=5",
+              "date": "2026-12-08",
+              "meta": "FTNN 新聞網",
+              "summary": "",
+              "is_new": true,
+              "_sort": "2026-12-08"
+            },
+            {
+              "title": "朝野皆支持投票年齡降至18歲 是否須修憲、何時施行仍無共識 - Rti 中央廣播電臺",
+              "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFA0R2xQeVVxUE5oNTBXVC1yWXBVLVAxRUJWUEYxWjkxNldFLU5SYXM4QUxKVnJxUGNOd2FyT3ktNUJHWUtWbnRnQmpmYU96NVFIQ0N6TDU0Nno?oc=5",
+              "date": "2026-12-07",
+              "meta": "Rti 中央廣播電臺",
+              "summary": "",
+              "is_new": true,
+              "_sort": "2026-12-07"
+            },
+            {
+              "title": "憲法第十四條修正案 - Netflix",
+              "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFB6Tm1pWnd1cU5TeWYwWEplMUJNdm1kR1lDQmNkeVRuSVROODY1M2xNQXRhcmNzT1A0M0pFMDJjQVRIS0NSSE43c21RRGx4LUdYY0s4?oc=5",
+              "date": "2026-12-04",
+              "meta": "Netflix",
+              "summary": "",
+              "is_new": true,
+              "_sort": "2026-12-04"
+            },
+            {
+              "title": "《憲法第十四條修正案》登上Netflix：艾娃杜威納接續《憲法第十三條修正案》，追問誰能算是美國人 - Martin Cid Magazine",
+              "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNb05NdTU1b0d4czdxS01kbTBTU29CblF0aUN1NjdLbHpwNUlsY0lJZXhCT1NDQVVIRExJS1cxYVNfWlZpQzRBREU1TGxnREJacDJOSHpIaUE1VHBrR25yeE10bGtwMzlCZWtUOFh5VlpZUXY2aHBTUER6alNwd2F4RU1ZX1hMTVNfYzJQeDNLM0FVX2pSaFlaZDNuSlZwSkVxdk5zT1cyWUY4WG1oU01TQjBMWS1yX3czQ2RuNV9SRzctaUc2SFdydEhZYXZxdExoT05QcTVyUTZRV05nUU92MGsyUGVfR2xwVFpscElkcmQwbkNPT0xqVkVJZUVWWkxtdUE?oc=5",
+              "date": "2026-12-04",
+              "meta": "Martin Cid Magazine",
+              "summary": "",
+              "is_new": true,
+              "_sort": "2026-12-04"
+            },
+            {
+              "title": "聽證不回答？ 美參議員預期黃仁勳援「第五修正案」 - 華視新聞網",
+              "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFA3WXR5WHpIMllFZlFKNUg2NHdqWTNtMDlkWDBJMk5ZTXUwU2ZHOHhzZEJ0dEp6WnJsWktRQ2lJTmo0WjJvamdXa2tBME9OcmtRckhPcTF5dzdtaHdwcjVVcFJhLWpFVGV0VHpteC1ldXdweFR2dG1OMA?oc=5",
+              "date": "2026-12-01",
+              "meta": "華視新聞網",
+              "summary": "",
+              "is_new": true,
+              "_sort": "2026-12-01"
+            },
+            {
+              "title": "國民黨「憲法判決可公投」修法列新會期優先法案 朝野再掀攻防 - 自由時報",
+              "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBQQUNOSUNZR1N3Sk9oMnB6UWxsRFhSZkZNUHVLMGlXN1JDNmplaVVNN1EyanZPQ2ZNZWx6bWxPc0hLWWVuX0lHQUx4eDdrSkw3MmFNcUluSWJkTnllLWFneHZZOF9RRktWZHfSAW9BVV95cUxNVV9zM0NseFZ0MGlUOUhGSU1XaDNaMHVnMWZaemdzTDlsRUQyNXZtVWhxMzBLa09pcjd5aTNEemdNaENPM1ZldlZPY25wdlluT1VfMGk0dDRjRlBNbk5oRU1fQ2t1R1ZQbkptdWx0ZDg?oc=5",
+              "date": "2026-09-30",
+              "meta": "自由時報",
+              "summary": "",
+              "is_new": false,
+              "_sort": "2026-09-30"
+            }
+          ]
+        },
+        {
+          "label": "🔥 基本權爭點",
+          "items": [
+            {
+              "title": "網路喊「台北明年爆疫病」 定調不罰？疾管署：以防過度傷害言論自由 - Yahoo新聞",
+              "url": "https://news.google.com/rss/articles/CBMinANBVV95cUxNd1M0cnRtRjVORlZPdjVBbnFFekhBOE1TWWhMVVZXblpqQ3RKcHNmMVRrN2lsVUxoLVVHa21uUUQwN2RvVUw1c09Jd3F1VHM0NUZqYk4xeW1NcHpHTE5rd1M0eVcwSkVTOEJJck53Mk9zMlBGUWowRjZKd2NxVGVSaEN3SGZQUU90ZHJGSkNEQ25fa3A1M3NPaFh0SW9IcElpTjZwMUs1RWNtODJxZVdWeFNVRnNrUm82QjI5Uy1qeGZfZmZqQ05kVWxNQUdNcUlFblN5S0MtY1lZLXFHS3lXbXVjZlFUanVvMF9vMXY4ejN3MTEwWWJKdVdSWkgya1hvdDVIdkJMYmhzajhWMmQzcWRrZGFoTkV4UVhLMGtPSE1nTHRmcnBfNlpKczRobzQ4bDhISUFOamxYOVFMaE5qdW1qR01ScEJuWE91S3NKS2lOTWV4WnVKNTBVZFByMUpFTm1QdS05aS1wZEdRekp4TDhEOUhCeDU1MllsSVctZWVmTkJGUENpdHNrblY2aF9Wb0ZYVkNGTlNLYUcy?oc=5",
+              "date": "2026-12-17",
+              "meta": "Yahoo新聞",
+              "summary": "",
+              "is_new": true,
+              "_sort": "2026-12-17"
+            },
+            {
+              "title": "讀家觀點／民意決定誰掌舵不能取代違憲審查| 民意論壇| 評論 - UDN",
+              "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5mQXpobUNaLUFPWnI2Z3pKU0RWTk5qaEFYMkx6OGNkMklYdkhGU2ZNc0RIelN3RndRbnFCTTVBVHNTeUdmTV80ZzhHbEpPSTJC?oc=5",
+              "date": "2026-12-15",
+              "meta": "UDN",
+              "summary": "",
+              "is_new": true,
+              "_sort": "2026-12-15"
+            },
+            {
+              "title": "癌症新藥基金入法 卓榮泰：未違憲就無權不副署 - 美麗島電子報",
+              "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBiVy1MTXpVdzVPVlg5UExFdEI5TmFxYk9EVXN1R3JtRkVFdXlkUl9KVVE3VXNnZ3lhRk5yNWtZbWxqOVpzZTM4WXhTOFcyUFBoRDZHYWd6ZmNzbVQ2cWtVQVpKbC1IWUZ0M3JUbEE0VmF4cV9CU2c2blh3?oc=5",
+              "date": "2026-12-15",
+              "meta": "美麗島電子報",
+              "summary": "",
+              "is_new": true,
+              "_sort": "2026-12-15"
+            },
+            {
+              "title": "癌症新藥基金入法也不副署？ 卓榮泰怒：別一直問我！問有無違憲 - ETtoday新聞雲",
+              "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBqMnprMS1Lc2Z2dC1HdHpzdkR4R191R3ZTbnBIUjZlNkFWV3Z5b1Vxa2lncmVtWmc4ZzR4bWtnSi02d2NOLW1pUl93MkxPWmpyenRNMnFfRHZjVlZNR2fSAUtBVV95cUxNNjdPdGc0bVZKZnZGXzdwM19zVXpiRlJEUHhLS2RlcEI4OF9kT3hLLTdqTl9UMUlCcWp0SUZ3MllQQWxNcHJyR0Z2NHM?oc=5",
+              "date": "2026-12-15",
+              "meta": "ETtoday新聞雲",
+              "summary": "",
+              "is_new": true,
+              "_sort": "2026-12-15"
+            },
+            {
+              "title": "德國極右首掌邦政權13萬人示威籲推動政黨違憲審查| 國際 - 中央社 CNA",
+              "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE44Snk4S1VHczBCb3V1V2p5Zlo1bTM1R0ZPQi1sX256S1BtY2FZYzZwOHM3WWNPTzBZeWJ6R0dleG9nTm9MdUJVVkVITUcwTGtCZjFOX0VjY21mNFJGOE9F?oc=5",
+              "date": "2026-12-13",
+              "meta": "中央社 CNA",
+              "summary": "",
+              "is_new": true,
+              "_sort": "2026-12-13"
+            },
+            {
+              "title": "擋下違憲支出逾兆元！卓榮泰任內11度不副署法案、理由一次看 - 三立新聞",
+              "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1zYThBbFRCTThBR2ZyVndEQnByUGtGV29ZTUZoNGo5eXc5NW5LWS1yR3lBa2xmbGg3MHcwWHZ3RnR6WW1rVkRZZNIBTEFVX3lxTE4yX3BaQWJ6dnVMUHFWdERwb3lMRVpLUmhCb053QlRxNlg0MWRjYVRyTmtVQ1JLcXNXc09TbUhlTjZKMHpYMHlJdkpSbG0?oc=5",
+              "date": "2026-12-05",
+              "meta": "三立新聞",
+              "summary": "",
+              "is_new": true,
+              "_sort": "2026-12-05"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "civil",
+      "name": "民法",
+      "exams": [
+        "司法官・律師二試"
+      ],
+      "desc": "契約・侵權行為・物權・不當得利・繼承・損害賠償…",
+      "columns": [
+        {
+          "label": "⚖️ 最高法院・大法庭見解",
+          "items": [
+            {
+              "title": "公司訂了「專利獎勵辦法」就高枕無憂？最高法院最新判決示警：未寫入契約，員工照樣能依法追討適當報酬！ - 北美智權",
+              "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFByR195NjZFd21qTWRzOGtwdllvQ0ZNNmZDdE02MG1NRk9VTHMxZ3lSQkc4ZUZkVGdsbFBGLTBHZEJ2c2d1Mkg0Xw?oc=5",
+              "date": "2026-12-15",
+              "meta": "北美智權",
+              "summary": "",
+              "is_new": true,
+              "_sort": "2026-12-15"
+            },
+            {
+              "title": "投保中心：財報不實責任，法人股東應與該代表人連帶負責- 商情 - 工商時報",
+              "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5VNENOZE1FZFRRV0FTLW5VeHliVnhpemczTTZnMlVrSkxSamVHa3c4Z0o0ck01azhoWWxSbVJlQl9yYnl4aXliRkRKRUM2TDdwZ3I3X1plZTd2cnhLQnZZ?oc=5",
+              "date": "2026-12-04",
+              "meta": "工商時報",
+              "summary": "",
+              "is_new": true,
+              "_sort": "2026-12-04"
+            },
+            {
+              "title": "張榮發基金會討10億遺產一審敗訴 最高法院見解：後立遺囑牴觸可視為撤回死因贈與 - PeoPo 公民新聞",
+              "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1JOEJaNHQ1b1NYSWxWWHJpdzRUZEpwcDlpR0J0d1VpWjJfbTExT0Z4b2lKMlZrT3Y1SnNvVUxTaHc3LTc0dnhEcA?oc=5",
+              "date": "2026-11-30",
+              "meta": "PeoPo 公民新聞",
+              "summary": "",
+              "is_new": true,
+              "_sort": "2026-11-30"
+            },
+            {
+              "title": "最高法院裁定肯認法人股東指派或改派代表人董監事執行職務致財報不實應負連帶賠償責任| 財富管理| 商情 - 經濟日報",
+              "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5aNXdjcWpicXFmWUU3ODVZRE5IRVFDNFhzYXRybnNzWmFBeUJlcFZkek5pVkRZVUo5WklTZ3pVUkRXV0tGLVhoVm9jMDI3R0VkLTByWDM2aXA4dw?oc=5",
+              "date": "2026-11-19",
+              "meta": "經濟日報",
+              "summary": "",
+              "is_new": true,
+              "_sort": "2026-11-19"
+            },
+            {
+              "title": "董監代表涉財報不實 法人股東也跑不掉！最高法院大法庭統一見解 投保中心按讚 | 太報 - LINE TODAY",
+              "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1aVmFNUFR6bjBHUG5LY3lINnJoRl91Y1dzZDRGMFRyNXBfN2dlME9yN1hDdG10Qlo2Q0pIWEpKODR1MU11RGpqajNQbDM3aUh5NHZWSVp3?oc=5",
+              "date": "2026-11-19",
+              "meta": "LINE TODAY",
+              "summary": "",
+              "is_new": true,
+              "_sort": "2026-11-19"
+            },
+            {
+              "title": "法人名譽受損算得清？學者：無形損失難估 - 自由時報",
+              "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE84UUNiTW1qTVBIWUdFX3VSRkQyak1qb2txQ2R0bXdzLU1iN2RpZXZlNURfQnZ2azlkaDI1ZGhTbE54aFRieXVkQ2dBY1F0bTN4RGh6bEFCZGU2WnM0U2Zz0gFkQVVfeXFMUE5fdnI4akJwT2tUV1BwRTJjSzV5Y215MEg5cDVaX1hoeDdsY3NHcHJRM3pZNTZlOV9Ta0lPS25MTHQ4M2hDa0NKZlFTWDFyNWNxM1RpVEUtOS1FWUhteUJVVm54UQ?oc=5",
+              "date": "2026-03-20",
+              "meta": "自由時報",
+              "summary": "",
+              "is_new": false,
+              "_sort": "2026-03-20"
+            },
+            {
+              "title": "重磅訊息：我國「首件」高等法院民事判決肯認閉鎖性公司章程股權限制規定不違反民法繼承規定| 安永台灣 - EY",
+              "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQQWpaQVh3TFp6TG9SOVhzYTNDRER5OHgzZG9pUGFldngwT3EyUldISUtnTHNWT1FpdmtPQ2xZZ1FWTHZ5cUxjZ3E1TWJ0VUV0ZU5zdDgtNng2Z0J5WXV0M3AtVURUVkI2Z3JWV3VBbjBpUlNnUTZEWWQtdjZ4MzZ1cXZGRUs4eFNJaG43RDF2YkVULXVJTEx4NXJIaXUyUmh3RmdENExsQ0MzMjZ6?oc=5",
+              "date": "2024-10-30",
+              "meta": "EY",
+              "summary": "",
+              "is_new": false,
+              "_sort": "2024-10-30"
+            },
+            {
+              "title": "最高法院大法庭裁定：原保地假人頭買賣無效 - 報導者The Reporter",
+              "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE10SUFHRnQ4a0k0OHA5d09OcW96OXk5eTlMMnZSZ2hMQWU3TlNLSEdNM05VeWVUaFBsbllidnJUdlo4Y3M0LTZsdlU0S3hZZGgxNUNJM2RVQXpQRm1aM0VYbEZuQjZtMVl0RzA0aVpUeU96b19h?oc=5",
+              "date": "2021-10-20",
+              "meta": "報導者The Reporter",
+              "summary": "",
+              "is_new": false,
+              "_sort": "2021-10-20"
+            }
+          ]
+        },
+        {
+          "label": "📋 修法・新法規",
+          "items": [
+            {
+              "title": "子女孝不孝順分遺產有差 民法修法長期顧父母、顧家業可多分 - 富比士地產王",
+              "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQQUdHNDZoQTR1b3J0Mm45dElLOE9RVFA3cGRvUkQ1SnRBLVZUclFfX2dWRGhpazluQzdUNlV5aVpVMGJzSnZIU3VCMjFuRVptLWNfTHUyTHVVeW9UYUNra1d1TnR5LWtTY2xrU01mT2dMSjhydmx4S3RDU2RRaGpQZ29Hc2tKTlFQalVWZjN2aTNOY3Boc3d2eA?oc=5",
+              "date": "2026-12-07",
+              "meta": "富比士地產王",
+              "summary": "",
+              "is_new": true,
+              "_sort": "2026-12-07"
+            },
+            {
+              "title": "長期照顧父母、協助家業可多分遺產！民法繼承修法新增「特別貢獻制度」，5個QA看懂影響 - Mombaby 媽媽寶寶懷孕生活網",
+              "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB1V3hBc1BPUnc1dWJtdl92SXd3OXhDY3dfcGp2M2JEeE91NHRCUDJyQ1Vwejk3c0hOa29FejI1MkpWUjB5bVI5Z0wwTGdITDlQZXBvbnRR?oc=5",
+              "date": "2026-11-30",
+              "meta": "Mombaby 媽媽寶寶懷孕生活網",
+              "summary": "",
+              "is_new": true,
+              "_sort": "2026-11-30"
+            },
+            {
+              "title": "配偶繼承制度修法｜2027年刪除手足特留分、配偶2/3應繼分草案與遺產分配 - Yahoo股市",
+              "url": "https://news.google.com/rss/articles/CBMiywNBVV95cUxNQ2xJQnlUeEJLSFh5eEFHQUU0clhQd2prUDA1OU1QRnJFWmRicnlUSFZNSThnZXZqS1ZLdFE5VWFPMG9YY0pDX01wVlNLTXlqUmhUQzh3emhQSGR1TDhybnZiZGd3WWxna0p4RHh4b0VFRkp0dERxN2lKdVBNUWFIaVJPck5xRTJBQVdaV3JSLUZvYk5PQ3N0RlpWRk5BNlRqSm8tZlN0aXZDdWstZnVWWXJWWFAyaWJVR3JKZlBsNXB6VFJhU0ZmRVZXQkx6WEl6VW5YU2V3ZjRQb3BTOHozMzlwTFlxdTBPbWtfc0h2QmQ0b2RBUDZkMkp0TXRCNlFsVTZWM3hvTUJQNFhMYTFOQ2N5YWZTcUY5ZnU3a0tKQ2dicFBIeXBiQURJNlVCRGFWVFZFYkdGckVyUGN0T0N6NVo4eDRidlJQVEhYWWVwLWFjWllSMUZGZ3FraFVnbEJUQ2pRcksxRzNHRmsyNk1uNzYtZlNVeHFpT1c0OUtkUTIwdUZranpWek1kZmRFMUpfeF9xSTVlTWhPNHBpZEhDXzNGb3NzNWVfRVM2ckFJZXFBMlJXU1Y3RkIyS25nRlR6ZldKblVMajBURjg?oc=5",
+              "date": "2026-11-26",
+              "meta": "Yahoo股市",
+              "summary": "",
+              "is_new": true,
+              "_sort": "2026-11-26"
+            },
+            {
+              "title": "不只特留分！法務部續修遺產配套 兄弟姊妹應繼分降為1/3 - 財訊",
+              "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1KdHY5UURwWW9uQmV0ZE5yRUlud256WFpUYngwOUJESGJ2T1d3V3JjQ0NuRHBva1NaaE1xaUxKVXRPYnJuS0w4eERyZnAxMWxNSFBWWmFxcGtwMThpYmF0VmdzM0ZzU1MwVG5KUkhYZ1E1Z19jUnpSRjBITQ?oc=5",
+              "date": "2026-11-26",
+              "meta": "財訊",
+              "summary": "",
+              "is_new": true,
+              "_sort": "2026-11-26"
+            },
+            {
+              "title": "行政院提修民法繼承編 配偶應繼分提高至2/3 - 中央社 CNA",
+              "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9RbFdraF8wTGlwZmdGaVItVkZMbnpJZTljanBtVTB1NE1JWTNHX2FVUXBFUFJEaTVIa0RKWGRpUFVYc3R1aWw2VW9YMVhEa3E3ODRaYnNTcXM1X1FFNWdR?oc=5",
+              "date": "2026-11-19",
+              "meta": "中央社 CNA",
+              "summary": "",
+              "is_new": true,
+              "_sort": "2026-11-19"
+            },
+            {
+              "title": "政院拍板「民法繼承編」修正草案 配偶應繼承分提高至2/3 兄弟姊妹降至1/3 - 台灣好新聞",
+              "url": "https://news.google.com/rss/articles/CBMi6ANBVV95cUxNR0tOQ2h6eWZ0N0x5NWRIN3FNUmtmQ3U2bXVNb0lzbjd0Z3hOMTJGc2U2SHZpLXVBM254Rm9xZ3NsTFZXelRUNG9GcWZPaDZGeEhsTi1UbHAzU1Z2R3l2bGwxQVBnNDAtRWVIdnF4RzQ5SV9rUzdxLUNubllVLUxhSTNvRU5DWUN1SXNiNkhoaTBSRm1kVUJYRFR3RmhzRUFvREZEVnhtZUd6UDhCclo1Ti1GSEY4eWRKazQ2WFQyN045QndYYnhmdGQtRVFZeWxmREtEdUxSTWl6ZlZ0Q0hINnZuNkdwaUdzWm1kdGsyczByR0JsZGplRFJUN1pZSXBkMi16OHB4X21fYXM3bmZoWWdKRkRFNVYtTnVfWUd5ZHRDOElsNmNab2ROc2dqRGVUdl84d1RGb2dSSjFab1dCMmxHc3ZGOUdWV2xyQUdzTnAzaGdIZnl4MUQwb1VCZ1F1a21FN1VSMGk3dmdzR2ROSjNGN0p3RlFRWG4yX0Zrb3pJVEdWNGdmNGhaN1JjaDdiaUp4MDJlaHd0UmZNMHNHMG9nNEhfWXRYcFlIaVZyVWVEa0sxVVhGMWF1dkVNcXJHRHdZemthUkE0RXRmNGt2RWRXd0FyWDFQcVRBMl93Qkw5U3UtWDJXbw?oc=5",
+              "date": "2026-11-19",
+              "meta": "台灣好新聞",
+              "summary": "",
+              "is_new": true,
+              "_sort": "2026-11-19"
+            },
+            {
+              "title": "「刪手足特留分」配套修法拍板 法定應繼分比例降為三分之一 - 公視新聞",
+              "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5jS0taYlNfTnpma2d4NzRrZVNHQUN1OHdOXzA2ajFtQ1R5SlpLQk1LdkhSY2RNdHFSaTJIVU05S1Y4R3RiQ2VQXy1Xa2VQSVk?oc=5",
+              "date": "2026-11-19",
+              "meta": "公視新聞",
+              "summary": "",
+              "is_new": true,
+              "_sort": "2026-11-19"
+            },
+            {
+              "title": "民法修正 立院刪除遺產繼承手足「特留分」 - UDN",
+              "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFA0ZVRmcXliR2t2RU9zMnBuSDVqV19KaXNhOFo4ZEJlSnZfSjlxQVBzNkVveTRkNnFZZmh0SDg1OUtvd0QzUXpkTmp3YVdaVnJm0gFWQVVfeXFMTzNjWUlNQ2txTTZvLW1QaFdObEp2X0VKLTNRYVhGWFhNN3RDbk1Dc19DRTFnbHlHTDg4X0ZLTlAyVEFNSWtNZW9HaXZNV3A1dDNpZ0FXM0E?oc=5",
+              "date": "2026-07-29",
+              "meta": "UDN",
+              "summary": "",
+              "is_new": false,
+              "_sort": "2026-07-29"
+            }
+          ]
+        },
+        {
+          "label": "🔥 爭點熱區",
+          "items": [
+            {
+              "title": "兄妹借名登記判決移轉土地 341萬土增稅逃不掉 - udn房地產",
+              "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9SZFFISmVIMlFkMTVDY29ySFo1c1NVUm9ZYjhoVWlpZzlya2JRRGVWNzRNdVlNYkFUWnlCWlpyYU5iNnpQR0xhaEhOdlhWQUxoMGQ3N2tIck9DNm9a0gFiQVVfeXFMT2lKcDVDbWMxTWd1Smo3ZXpUbDZjYVJFY21vMGhmX2RwVEgtVmZUSVRHRDhSQzFiR3QycHNISVN3bTVrYnRYOURrMjZqNEV4Z08wbklWblZlbFROYU1JRHB6aVE?oc=5",
+              "date": "2026-12-14",
+              "meta": "udn房地產",
+              "summary": "",
+              "is_new": true,
+              "_sort": "2026-12-14"
+            },
+            {
+              "title": "松山油漆廠40億黨產爭議定讞 國民黨僅獲確認3股東借名關係存在 | 自由電子報 - LINE TODAY",
+              "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE45cE9mbVpTVUo5NFUzNFlibjdwMzN1dGRuWGk1VUxVaUV1a3Y2bW9KaXZRX0FuSFM3TGpybFd5bUtEeUJ2TTY0N01HMXlha2lCaThjTG9n?oc=5",
+              "date": "2026-12-09",
+              "meta": "LINE TODAY",
+              "summary": "",
+              "is_new": true,
+              "_sort": "2026-12-09"
+            },
+            {
+              "title": "iKnow - 科技產業資訊室",
+              "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE50ZVhDUGI4V1dPYWM3cFcwMy1RRTRTRzNyOXl4dFlUSjNYWGVnZ0R2TncwS1pUWDg5TnVZX3FPZVVMdWF0S1RxSE13Y0pXSVhpLUVpTVhBckdOdw?oc=5",
+              "date": "2026-11-26",
+              "meta": "科技產業資訊室",
+              "summary": "",
+              "is_new": true,
+              "_sort": "2026-11-26"
+            },
+            {
+              "title": "中廣花蓮台被交通部索不當得利 中廣判付租金定讞 - 匯流新聞網",
+              "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1zbGVUWHYzemRrTldVSkVicmZUdkpXbDRHakpsNXZIUktLZFN5UWxFWmVvUm5nNUNTeUpoUm5Eb2xaZWVqd1ZaYXhR?oc=5",
+              "date": "2026-11-16",
+              "meta": "匯流新聞網",
+              "summary": "",
+              "is_new": false,
+              "_sort": "2026-11-16"
+            },
+            {
+              "title": "土地借名登記給親人！過世後繼承人討回 稅務局：仍須繳土增稅 - 好房網News",
+              "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE15OE9sNFFQZzI2REFvSklFcGF2NUJqT1daT0ZmUDlnbGI2UmVTUDJUT0ZCSjNha3FnaUlHaFA3TlhFb0JsYWRNeVhMd0RabTYwWDhlX0tMb1A5QTZuaXBmQ05NTE81b1ZKWnhz0gFwQVVfeXFMT2UyWW1OTlZjd2RGN1k3djc4ZVUtZXh3Ykh2TzNRM0FHOTIzRjVDM0F3VlpxbGVGTkY3QzJXeng4Qk40b0wxTTJ2a2duN0lZaUE2dHVFa2lYXzNJa0tZZ2hEeFZlaXFfTzl4c3VKNS1sQw?oc=5",
+              "date": "2026-10-27",
+              "meta": "好房網News",
+              "summary": "",
+              "is_new": false,
+              "_sort": "2026-10-27"
+            },
+            {
+              "title": "民法179條借名登記判決父出資買地登記兒名下如何成功討回- 社會 - 中時新聞網",
+              "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9vWFdSTHBVQWFDSzk3cXU5aFlLYWx2VlZrTzctSnlhS1lVOW1CdWJ5TWJwNDFWa2FFRlNqTlVDRjZPQ2dkZ0o4dWYtTDNYTkladXExODBqcTlXbEtaQVNOckIzRUUxWUV0eWVzcXF3?oc=5",
+              "date": "2026-09-11",
+              "meta": "中時新聞網",
+              "summary": "",
+              "is_new": false,
+              "_sort": "2026-09-11"
+            },
+            {
+              "title": "泰雅渡假村案 原保地借名修法掀朝野攻防 - 原住民族文化事業基金會",
+              "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1MSXJxRDJxUFppbGNPejdOMTFSeERXX01TYV9jVHVrZHR0QnJvaHVmckY0NnpkUnN6RzY3bEtuckVaeWNmOEE?oc=5",
+              "date": "2026-07-29",
+              "meta": "原住民族文化事業基金會",
+              "summary": "",
+              "is_new": false,
+              "_sort": "2026-07-29"
+            },
+            {
+              "title": "國民黨「借名登記」40億松山油漆廠 台北地院判決書曾證實 - 自由時報",
+              "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9fUkNqTUhuOUNBeDBxMER4S1MxdmtSQ1dWeUdIQVYzSWEzdnJMWkt4TlB6QzBiVFVWUVZrRUZVbjNPOHIzeEh0SC1PUGhKNi1uR3E0aTZzSXBZWlpBQURveDVOUmJBZEJH0gFuQVVfeXFMTXlxQU9KeE9aSjVuVDBuT0pyOU8tX3BXaGV0OU5RS01vR3paUTRxU0JObU4zc1lGT2dRNm54a3UyWnJIQzdxQ29mZ2JPMXRWYWl4cG9PNTdpYkpmT085VF9rTE5wRnhOLTN2TG9iQUE?oc=5",
+              "date": "2026-07-19",
+              "meta": "自由時報",
+              "summary": "",
+              "is_new": false,
+              "_sort": "2026-07-19"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "commercial",
+      "name": "商事法",
+      "exams": [
+        "調查局",
+        "司法官・律師二試"
+      ],
+      "desc": "公司法・證券交易法・票據法・保險法・企併法…公司治理與內線交易",
+      "columns": [
+        {
+          "label": "⚖️ 最高法院・大法庭見解",
+          "items": [
+            {
+              "title": "最高法院裁定肯認法人股東指派或改派代表人董監事執行職務致財報不實應負連帶賠償責任| 財富管理| 商情 - 經濟日報",
+              "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5aNXdjcWpicXFmWUU3ODVZRE5IRVFDNFhzYXRybnNzWmFBeUJlcFZkek5pVkRZVUo5WklTZ3pVUkRXV0tGLVhoVm9jMDI3R0VkLTByWDM2aXA4dw?oc=5",
+              "date": "2026-11-19",
+              "meta": "經濟日報",
+              "summary": "",
+              "is_new": true,
+              "_sort": "2026-11-19"
+            },
+            {
+              "title": "董監代表涉財報不實 法人股東也跑不掉！最高法院大法庭統一見解 投保中心按讚 | 太報 - LINE TODAY",
+              "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1aVmFNUFR6bjBHUG5LY3lINnJoRl91Y1dzZDRGMFRyNXBfN2dlME9yN1hDdG10Qlo2Q0pIWEpKODR1MU11RGpqajNQbDM3aUh5NHZWSVp3?oc=5",
+              "date": "2026-11-19",
+              "meta": "LINE TODAY",
+              "summary": "",
+              "is_new": true,
+              "_sort": "2026-11-19"
+            },
+            {
+              "title": "冤案零容忍是法治國家的底線－－「大同鄭文逸案」的判決省思 - ETtoday新聞雲",
+              "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1PR2QtV2I4OExCZGFGLWt4LXhwbldZaVlYb3dGZVhWMFBwcTZldDVTUWNHT0lMLVk2VjhzSHV3QzBXMlZwRE5iOHV6djZXV2vSAU5BVV95cUxQTC1PTHNWd1huX2VoZFlUVXJJMzhwU2p0TExOd0xicHBEOEF5TG4tT094eEZhb2QzUU9nZjNWQnN0LVZGOFR2b0xQYW9VUUE?oc=5",
+              "date": "2026-09-30",
+              "meta": "ETtoday新聞雲",
+              "summary": "",
+              "is_new": false,
+              "_sort": "2026-09-30"
+            },
+            {
+              "title": "三中案最高法院判決 馬英九等人無罪確定 - 美麗島電子報",
+              "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9IbkhLTkVGbzBhR3p5X2wzVmNDUGpWSEc0cHo3VlVlc3VVUGd2SkZLYzBGLVI0Wm1lSEdBaDk3OHpka2QzczNrRmRhSVMxY3Y2Umc?oc=5",
+              "date": "2026-07-08",
+              "meta": "美麗島電子報",
+              "summary": "",
+              "is_new": false,
+              "_sort": "2026-07-08"
+            },
+            {
+              "title": "快訊／馬英九三中案無罪確定！ 全案唯一有罪蔡正元再判6個月定讞 - 鏡週刊Mirror Media",
+              "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1SVlJ5MWJBRGU1d2l5VThHWFJNYTJrd0dBcmduLXJUTDc3M0ZlWWpTYkcyX1ZhaFBkOUVpcm9tWjd5TkR2Vks4UGJSYjZyZm9aaW14ek1wUlMxNGc?oc=5",
+              "date": "2026-07-08",
+              "meta": "鏡週刊Mirror Media",
+              "summary": "",
+              "is_new": false,
+              "_sort": "2026-07-08"
+            },
+            {
+              "title": "公司法論壇 賴英照解讀美關稅判決 - UDN",
+              "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE42TENkeDZKTmRzMUdrUFowR1phMjgwWWxNQnlIOWpHQWI0UHI2TXpsYXVWakd1RWpXMmZrMmNIVE1reUFSa1MxSGVWT1lOSHVN0gFWQVVfeXFMUGhVOTBTN0FFQ09ZYTZnX3c5RHdmOWhwNmlTMUdtOEFXcW4weVdBY0RYeC1ZZHhJcDJ2SHpJYmRLdTJsZGxjUmV6ODhBWEgyUmlIdUdXRXc?oc=5",
+              "date": "2026-06-19",
+              "meta": "UDN",
+              "summary": "",
+              "is_new": false,
+              "_sort": "2026-06-19"
+            },
+            {
+              "title": "政院通過「保險法」部分條文修正草案增訂豁免扣押或強制執行門檻兼顧債權人利益及保戶權益|內政 - 僑新聞",
+              "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5zSHNZOXZxbFlTU0xxOFJLUlp3X19KSjhyWV9TbW43VkY3YktnRmFxM09Ka04tamY2cFRqVC02QkZtNlo4TktlZHl1RQ?oc=5",
+              "date": "2025-03-16",
+              "meta": "僑新聞",
+              "summary": "",
+              "is_new": false,
+              "_sort": "2025-03-16"
+            },
+            {
+              "title": "最高法院民事大法庭裁定：債權人「可」針對債務人之保單申請強制執行| 安永台灣 - EY",
+              "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPUDViYkplU2hoRmlEbXA3YXppMFh6WUROcnRTbkxPVlQ2aTcyRzB1cTVwekFXa0VSby10SC1feHNGNXFXM3FTaGFYUFRPOTMyVldNQnU3ZzJMWklkR3hJX1pNTUdVYVJsWGdHU2w2STNZQjJINlExZ1R0dzNEYkNQMWVoMmZJY2RnRTVQV1FaTER0al8tcFZrakFWTnNGMXJn?oc=5",
+              "date": "2024-10-29",
+              "meta": "EY",
+              "summary": "",
+              "is_new": false,
+              "_sort": "2024-10-29"
+            }
+          ]
+        },
+        {
+          "label": "📋 修法・新法規",
+          "items": []
+        },
+        {
+          "label": "🔥 公司治理・矚目案",
+          "items": [
+            {
+              "title": "張國華連爆內線交易疑雲 律師質疑金融監理失靈 籲全面徹查 | 品觀點的貼文 - 鉅亨號",
+              "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE4tS2lwV2Z4WHUxYVBOWWI3Q19xUDhDT0E1ekRHOG50N0ZwWThpMkN1UWt0VVRsbGl2QUY1ZS1KX3VrdnNhR0VFUg?oc=5",
+              "date": "2026-12-17",
+              "meta": "鉅亨號",
+              "summary": "",
+              "is_new": true,
+              "_sort": "2026-12-17"
+            },
+            {
+              "title": "張國華連爆內線交易疑雲 律師質疑金融監理失靈 籲全面徹查 - 墨新聞-MORE News",
+              "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFBEZHUtblNaN0xPTDZzLXoxekJjdjNUcy1YQnlVS05KSlRzUzJxYmJ0dmlXbWhsM3c2SFRPR29WQnBwQQ?oc=5",
+              "date": "2026-12-17",
+              "meta": "墨新聞-MORE News",
+              "summary": "",
+              "is_new": true,
+              "_sort": "2026-12-17"
+            },
+            {
+              "title": "長榮集團再傳內線交易爭議 金管會說話了 - UDN",
+              "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5RbUhLTXc3ZDZPVGp5YkFQRHAwTmNzMDNOVXA4VkZtUnpnV1VXMzF5NlpOdXYyQV9ZM1FKUnR6QjFSQVVJYmlnTXdmTVlaY0VB0gFWQVVfeXFMTTRKWlp1ZU50ZkNVVW1DelczNFYwTHZyTEN3SHFRQ00tN1JNQnBkSlkwMEJwdjVpODRFLUlSNVhKdy1mb1pxaGpYNTRQdXNEbzZhMzBBQVE?oc=5",
+              "date": "2026-12-15",
+              "meta": "UDN",
+              "summary": "",
+              "is_new": true,
+              "_sort": "2026-12-15"
+            },
+            {
+              "title": "2211 長榮鋼- 長榮集團再傳內線交易爭議金管會說話了- 股市爆料同學會 - CMoney",
+              "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1xejRRTmxtOWhXSnZvMTJucURPTnZIWVRyUUQ1OXRFc1ptTVhyQmh2T3BGajhjYUtmSGw2VmRfNEZLSENXSFJ4VVpTczBnQUdKUkUtVXh0VkM?oc=5",
+              "date": "2026-12-15",
+              "meta": "CMoney",
+              "summary": "",
+              "is_new": true,
+              "_sort": "2026-12-15"
+            },
+            {
+              "title": "長榮再爆內線3》從爭產到內線交易 長榮多起官司一次看 - 民報",
+              "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9OakRYdm1NSVJEVG0ybWxQT2tlaTBoTXJiaTI5ZlBnZkI2dzVGOEdkbmRKallwbjhINFhnV2FFYi1OcFlGVUFval96WHdTUGNGOE5wbFpCZDRDOTVSUXZwdDNMWE4?oc=5",
+              "date": "2026-12-14",
+              "meta": "民報",
+              "summary": "",
+              "is_new": true,
+              "_sort": "2026-12-14"
+            },
+            {
+              "title": "女牙助再爆爭議！ 遭控「下符」操控夫、掏空公司｜#鏡新聞 - Yahoo新聞",
+              "url": "https://news.google.com/rss/articles/CBMisAJBVV95cUxPUHc1OThhQmY5SDRtY096ZVJfQlFFNWpSN1N5Qk5rSnhRRURjdzVSZ1RLWlpkQ2hsUWE5NDk0eVlwM1FWWldjdk9mdUwycDI3eUNvR2Q3RkNzMkpkZXVtaW94NEVwei00NnE4U1Y5V0RuTUVmSEZNNmZCRjFGcXlnSmJGOGw2RkdfNFZnbWJSNjQyNTVTZEdmdS1URURXTXd5SjBWdGR3UkZRb0JaUlFWSWtqUFBsVVVZb09taVFoaTRfR0VjelJ0V0tjNU03WHRvd3pIWFB4Z2VVXzFXcUNtWHJVTVI4S0s4OW9JRkZCU2pUeU5WWk4zenpNdzBMVF9qd1hOdUJxSTdxNnVkcWxna3dDQzhQMEwxVUhaWUY5Z19qZEkwUHc3cGRPcGZua2pn?oc=5",
+              "date": "2026-12-14",
+              "meta": "Yahoo新聞",
+              "summary": "",
+              "is_new": true,
+              "_sort": "2026-12-14"
+            },
+            {
+              "title": "飛躍文創終止興櫃前搶先賣股 前董座等5人涉內線交易起訴 避損822萬 - PeoPo 公民新聞",
+              "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBDWFVUUzhHdlV3ZS1aWk02V19IUjB6U3gyaGVJaTVEVDY4TkFBeVpSMXJJMmI4emN6UmlVcm5KZE5lT1dhX0lxTg?oc=5",
+              "date": "2026-12-02",
+              "meta": "PeoPo 公民新聞",
+              "summary": "",
+              "is_new": true,
+              "_sort": "2026-12-02"
+            },
+            {
+              "title": "飛躍文創前董事長涉內線交易避損758萬 北檢起訴5人 - 中央社 CNA",
+              "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9mQTQxeV91bFV6TW9aOXF1aXlZU19IblIwLVdnZzc1SndLcVZwdHJEV1ktMnVFZ0Q2RTVLV0VMdGRPemtHUExHUkFUd1hxMFQ0RnhmQXAxeUx6TTgyazd3?oc=5",
+              "date": "2026-12-02",
+              "meta": "中央社 CNA",
+              "summary": "",
+              "is_new": true,
+              "_sort": "2026-12-02"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "cons_court": [],
+  "moj_law": [
+    {
+      "title": "行政院令：115年12月2日修正公布之「就業保險法」部分條文，自116年1月1日施行",
+      "url": "http://www.moj.gov.tw/umbraco/surface/Ini/CountAndRedirectUrl?nodeId=295571",
+      "date": "2026-12-15",
+      "meta": "法務部・全國法規最新消息",
+      "summary": "",
+      "is_new": true,
+      "_sort": "2026-12-15"
+    }
+  ],
+  "moj_news": [
+    {
+      "title": "有關媒體報導今（17）日本部鄭部長基於職責在立法院司法及法制委員會，就委員垂詢國家安全案件是否適宜由國民法官參與審理進行說明時，司法院秘書長未予尊重並插話，且指稱本部鄭部長說謊一事，與事實不符，嚴重混淆視聽，本部甚表遺憾，認應予嚴正澄清並說明如下：",
+      "url": "http://www.moj.gov.tw/2204/2795/2796/295684/post",
+      "date": "2026-12-17",
+      "meta": "法務部・新聞",
+      "summary": "一、依《國民法官法》第6條第1項第5款規定，案件若有顯不適當之情形，法院得裁定不行國民參與審判，其立法理由明列「涉及國防機密」。國安案件具高度敏感性，攸關國家機密、情報來源與相關人員安全，證據調查具特殊性；若交由國民法官審理，不僅程序冗長、機密難以當庭開示，更難排除境外敵對勢力藉機滲透刺探之風險，亦增加國民法官的安全顧慮與負擔。 二、本部鄭部長係根據上開規定，具體說明臺灣橋頭地方檢察署檢察官偵辦之",
+      "is_new": true,
+      "_sort": "2026-12-17"
+    },
+    {
+      "title": "行政院院會於今日通過「民法繼承編部分條文修正草案」及「民法繼承編施行法部分條文修正草案」",
+      "url": "http://www.moj.gov.tw/2204/2795/2796/292695/post",
+      "date": "2026-11-19",
+      "meta": "法務部・新聞",
+      "summary": "為因應將自116年2月17日施行之民法第1223條，本部提出「民法繼承編部分條文修正草案」及「民法繼承編施行法部分條文修正草案」，經行政院院會於今(19)日審查通過。草案修正重點如下：一、 民法繼承編部分條文修正草案(一) 修正兄弟姊妹與配偶同為繼承人時之應繼分比例鑑於現今社會家庭生活型態改變，兄弟姊妹間之關係未若以往緊密，又我國已進入超高齡社會，當配偶與兄弟姊妹共同繼承，且被繼承人生前未預立遺囑",
+      "is_new": true,
+      "_sort": "2026-11-19"
+    },
+    {
+      "title": "今（29）日行政院院會通過司法院送請會銜少年事件處理法部分條文修正草案及第十八條之二修正草案",
+      "url": "http://www.moj.gov.tw/2204/2795/2796/290312/post",
+      "date": "2026-10-29",
+      "meta": "法務部・新聞",
+      "summary": "行政院院會於29日通過司法院會銜之「少年事件處理法部分條文修正草案」及「少年事件處理法第18條之2修正草案」，本次修正重點及行政院會銜所提建議條文，說明如下： 增訂少年重大犯罪案件被害人訴訟參與制度 針對故意致人於死或重傷之少年刑事案件，增訂被害人得聲請參與本案訴訟程序，如被害人有法定不能聲請之情形，得由其法定代理人或特定親屬聲請；如被告為被害人之法定代理人或特定親屬，且無其他得聲請之人時，得由被",
+      "is_new": false,
+      "_sort": "2026-10-29"
+    },
+    {
+      "title": "行政院會通過法院組織法部分條文修正草案 強化人力彈性運用、有效減輕辦案負擔",
+      "url": "http://www.moj.gov.tw/2204/2795/2796/289425/post",
+      "date": "2026-10-19",
+      "meta": "法務部・新聞",
+      "summary": "行政院院會於15日通過司法院會銜之「法院組織法部分條文及第11條附表、第33條附表、第73條附表、第74條附表修正草案」，本次修正以「檢院同步升級」為主軸，透過相近職務員額合併編列、機關分類細緻化及補強專業輔助人力，使人力配置更貼近實際業務需求，有效減輕檢察官工作負擔，提升司法運作效能。本次修正有關檢察機關部分之三大重點說明如下： 一、 一類地方檢察署(下稱地檢署)再分級，以充分反映人力需求考量地",
+      "is_new": false,
+      "_sort": "2026-10-19"
+    },
+    {
+      "title": "今（13）日行政院院會通過洗錢防制法修正草案",
+      "url": "http://www.moj.gov.tw/2204/2795/2796/284480/post",
+      "date": "2026-08-13",
+      "meta": "法務部・新聞",
+      "summary": "今（13）日行政院院會通過洗錢防制法修正草案 「洗錢防制法」部分條文修正草案於今（13）日經行政院院會討論通過，本次修法係為持續強化我國洗錢防制體系、因應新興犯罪及資金移轉態樣，並與防制洗錢金融行動工作組織（FATF）國際標準接軌，進一步完善實質受益人透明度、跨機關資訊共享及公私部門協力機制，修正重點如下： 增訂特定犯罪規範，防堵洗錢漏洞 將未完成洗錢防制、服務能量登記或登錄，即提供虛擬資產或第三",
+      "is_new": false,
+      "_sort": "2026-08-13"
+    },
+    {
+      "title": "立法院今日三讀通過刪除民法「兄弟姊妹特留分」規定 法務部支持修法方向，將儘速推動配套修法，完善現代繼承法制",
+      "url": "http://www.moj.gov.tw/2204/2795/2796/283198/post",
+      "date": "2026-07-28",
+      "meta": "法務部・新聞",
+      "summary": "立法院於今(28)日三讀通過委員提案修正民法第1223條及民法繼承編施行法第12條規定，刪除「兄弟姊妹特留分」，與本部修法方向相同，本部敬表支持。 本次刪除「兄弟姊妹特留分」規定，主要係因應現代社會家庭生活型態改變，兄弟姊妹間之關係已未若以往緊密，為回應社會期待，而酌予放寬對遺囑人遺囑自由之限制。惟本次乃刪除兄弟姊妹之「特留分」，其「應繼分」規定則仍予維持，是如被繼承人未於生前預立遺囑排除兄弟姊妹",
+      "is_new": false,
+      "_sort": "2026-07-28"
+    },
+    {
+      "title": "對抗毒駕、酒駕及特殊重大暴力犯罪 行政院院會通過相關不得假釋及刑法施行法修正草案",
+      "url": "http://www.moj.gov.tw/2204/2795/2796/280219/post",
+      "date": "2026-06-25",
+      "meta": "法務部・新聞",
+      "summary": "為遏止毒駕、酒駕及特殊重大暴力犯罪之重複發生，及因應司法院釋字第801號解釋宣告有關羈押日數未算入假釋已執行期間違反平等原則，本部參考相關外國立法例，廣納審檢辯學及機關代表意見，擬具修正草案陳報行政院審查。行政院對此修正草案至為重視，為求慎重，密集召開多次審查會議，聽取各機關意見及凝聚跨部會共識，於今(25)日經行政院院會討論通過，將函請司法院會銜送請立法院審議。俟修法通過後，毒駕、酒駕及特殊重大",
+      "is_new": false,
+      "_sort": "2026-06-25"
+    },
+    {
+      "title": "行政院院會今（18）日通過毒品危害防制條例第33條及第36條修正草案 增列唾液採驗，強化特定人員毒品防制效能",
+      "url": "http://www.moj.gov.tw/2204/2795/2796/279668/post",
+      "date": "2026-06-18",
+      "meta": "法務部・新聞",
+      "summary": "現行毒品危害防制條例第33條規定，各主管機關對於所屬或監督之特定人員，於必要時得要求其接受毒品檢驗，惟現行規定採驗方式限於尿液檢體。鑒於近年毒品檢驗技術持續發展，不同類別特定人員之列管考量有異，現行僅得採驗尿液之規定，已難完全符合實務需要。為提升毒品防制工作效能，本次修正增列唾液為毒品採驗之方式，以符合毒品檢驗之實務需求。本次修正後將配合調整特定人員尿液採驗辦法，使各主管機關得依其業務特性規劃適當",
+      "is_new": false,
+      "_sort": "2026-06-18"
+    }
+  ]
+}
