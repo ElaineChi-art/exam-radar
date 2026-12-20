@@ -254,16 +254,16 @@ def build_html(date_str, generated_at, subjects, cc_items, cc_updated,
                gap:8px; flex-wrap:wrap; }}
   .hlfeed a {{ color:#ffe3b0; text-decoration:none; flex:1; min-width:60%; }}
   .hlfeed a:hover {{ text-decoration:underline; }}
-  .schip {{ flex:none; font-size:11px; font-weight:700; padding:1px 8px; border-radius:999px;
+  .schip {{ flex:none; font-size:12.5px; font-weight:700; padding:1px 8px; border-radius:999px;
            background:#2a2012; color:#ffce85; }}
   .topic h2 {{ margin:0 0 14px; font-size:18px; display:flex; align-items:center;
               flex-wrap:wrap; gap:8px; }}
   .desc {{ color:#7c8696; font-size:13px; font-weight:normal; flex-basis:100%; }}
-  .tag {{ font-size:11px; font-weight:600; padding:2px 8px; border-radius:6px; }}
+  .tag {{ font-size:12.5px; font-weight:600; padding:2px 8px; border-radius:6px; }}
   .tag.tw {{ background:#1f2e3a; color:#7fb5ff; }}
   .tag.hot {{ background:#3a2a12; color:#ffce85; }}
   .etags {{ display:inline-flex; gap:5px; flex-wrap:wrap; }}
-  .etag {{ font-size:11px; font-weight:600; padding:2px 8px; border-radius:999px; }}
+  .etag {{ font-size:12.5px; font-weight:600; padding:2px 8px; border-radius:999px; }}
   .etag.t-mjib {{ background:#2a1d2e; color:#e0a0ff; }}
   .etag.t-judge {{ background:#16302a; color:#6fe0b0; }}
   .cols {{ display:grid; grid-template-columns:repeat(3,1fr); gap:16px; }}
@@ -282,10 +282,10 @@ def build_html(date_str, generated_at, subjects, cc_items, cc_updated,
   .feed a {{ color:#ffce85; text-decoration:none; }}
   .feed a:hover {{ color:#ffe3b0; text-decoration:underline; }}
   .m {{ margin-top:3px; }}
-  .new {{ background:#3a2a12; color:#ffce85; font-size:10px; font-weight:700;
+  .new {{ background:#3a2a12; color:#ffce85; font-size:12px; font-weight:700;
          padding:1px 6px; border-radius:5px; margin-right:6px; }}
-  .date {{ color:#8a93a3; font-size:11px; margin-right:8px; }}
-  .src {{ color:#7c8696; font-size:11px; }}
+  .date {{ color:#8a93a3; font-size:12.5px; margin-right:8px; }}
+  .src {{ color:#7c8696; font-size:12.5px; }}
   .sum {{ color:#aeb6c2; font-size:12.5px; margin:5px 0 0; display:block; }}
   .empty {{ color:#6b7280; font-size:13px; }}
   .ccfeed {{ list-style:none; margin:0; padding:0; display:grid;
@@ -313,7 +313,7 @@ def build_html(date_str, generated_at, subjects, cc_items, cc_updated,
   <h1>⚖️ 申論實務雷達 · 調查局法律實務組 ／ 司法官・律師第二試</h1>
   <p>每天自動抓「最新實務見解（大法庭／最高法院／憲法法庭）＋新法規／修法」＝申論命題熱區</p>
   <p>資料日期：{date_str}　·　產生時間：{generated_at}　·　🆕 = 近 30 天</p>
-  <div class="cd" id="countdown">倒數計算中…</div>
+  <div class="cd" id="countdown"></div>
 </header>
 <div class="toc-trigger" aria-hidden="true">☰ 目錄</div>
 <aside class="toc"><div style="font-size:12px;color:#7c8696;margin-bottom:10px;font-weight:600">章節目錄</div>{toc_html}</aside>
@@ -330,7 +330,8 @@ def build_html(date_str, generated_at, subjects, cc_items, cc_updated,
       var d=Math.ceil((new Date(t[1])-now)/864e5);
       if(d>=0) out.push(t[0]+" 倒數 "+d+" 天");
     }});
-    document.getElementById('countdown').textContent = out.join("　·　") || "考試已開始，加油！";
+    var el=document.getElementById('countdown');
+    if(out.length) el.textContent = out.join("　·　"); else el.style.display="none";  // 考試都過了就不顯示倒數
   }})();
 </script>
 {graph_scripts}
